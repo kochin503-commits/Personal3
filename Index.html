@@ -1,0 +1,868 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f6f5ff">
+<meta name="description" content="昨日の自分より一歩だけ。ロシア語・ドイツ語・中国語・韓国語の語彙を楽しく復習する単語帳。">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="VOCAB LAB">
+<link rel="icon" type="image/png" sizes="192x192" href="data:image/png;base64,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">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<title>VOCAB LAB｜多言語単語帳</title>
+<style>
+  :root{
+    --bg:#f6f5ff; --paper:#ffffff; --ink:#24233b; --muted:#85849b;
+    --line:#e9e7f3; --purple:#7457e8; --purple2:#a28cf6; --lav:#eeeaff;
+    --mint:#dff7ed; --green:#21865f; --yellow:#fff2c9; --orange:#bd7819;
+    --pink:#ffe6ef; --red:#c64e75; --shadow:0 16px 42px rgba(62,48,130,.09);
+    --radius:24px;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:radial-gradient(circle at 88% 5%,#ebe7ff 0,transparent 27rem),var(--bg);color:var(--ink);font-family:ui-rounded,"Hiragino Kaku Gothic ProN","Noto Sans JP",system-ui,-apple-system,sans-serif;min-height:100vh}
+  button,input,select{font:inherit}
+  button{cursor:pointer}
+  .app{max-width:1040px;margin:0 auto;padding:24px 20px 64px}
+  header{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:23px}
+  .brand{display:flex;align-items:center;gap:13px;min-width:0}
+  .brand-mark{width:48px;height:48px;border-radius:17px;background:linear-gradient(145deg,#8068ef,#b19eff);display:grid;place-items:center;color:white;font-size:23px;font-weight:900;box-shadow:0 8px 20px #8c78e84d;flex:none}
+  .brand-name{font-size:12px;font-weight:900;letter-spacing:.16em;color:var(--purple);margin-bottom:2px}
+  h1{font-size:21px;line-height:1.2;margin:0;font-weight:900;letter-spacing:-.03em}
+  .header-right{display:flex;align-items:center;gap:9px}
+  .pill{background:#fff;border:1px solid var(--line);padding:9px 13px;border-radius:99px;font-size:12px;color:#66627f;font-weight:800;white-space:nowrap}
+  .pill strong{color:var(--purple);font-size:14px;margin-right:3px}
+  .top-nav{display:flex;gap:8px;padding:6px;background:var(--lav);border-radius:16px;margin-bottom:21px}
+  .nav-btn{flex:1;border:0;background:transparent;color:#77738f;font-weight:800;font-size:13px;padding:12px 9px;border-radius:12px;transition:.2s}
+  .nav-btn.active{background:#fff;color:var(--purple);box-shadow:0 3px 10px #38306b0d}
+  .hero{background:linear-gradient(115deg,#7457e8,#9078f1 65%,#ad99f8);border-radius:27px;color:#fff;padding:23px 25px;margin-bottom:18px;position:relative;overflow:hidden;box-shadow:0 15px 35px #765de52b}
+  .hero:after{content:"я";position:absolute;right:27px;top:-41px;font-family:Georgia,serif;font-size:175px;font-weight:700;color:#ffffff12;transform:rotate(9deg);pointer-events:none}
+  .hero-kicker{font-size:11px;letter-spacing:.14em;font-weight:900;opacity:.8;margin-bottom:8px}
+  .hero-line{display:flex;align-items:flex-end;justify-content:space-between;gap:15px;position:relative;z-index:1}
+  .hero h2{font-size:clamp(20px,4vw,27px);margin:0 0 5px;letter-spacing:-.04em}
+  .hero p{font-size:12px;opacity:.85;margin:0;line-height:1.6}
+  .hero-level{text-align:right;white-space:nowrap}
+  .hero-level strong{display:block;font-size:27px;line-height:1.1}
+  .hero-level span{font-size:10px;opacity:.8;font-weight:800;letter-spacing:.1em}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:11px;margin-bottom:19px}
+  .stat{background:var(--paper);border:1px solid var(--line);border-radius:17px;padding:13px 15px;box-shadow:0 5px 18px #38306b06}
+  .stat-label{font-size:10px;color:var(--muted);font-weight:800;margin-bottom:5px}
+  .stat-value{font-size:21px;font-weight:900;letter-spacing:-.04em}
+  .stat-value small{font-size:11px;color:#8b89a0;font-weight:700;margin-left:3px}
+  .panel{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow)}
+  .panel-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px}
+  .panel-title{font-size:16px;font-weight:900;margin:0;letter-spacing:-.02em}
+  .panel-sub{font-size:11px;color:var(--muted);margin-top:4px}
+  .tag{font-size:10px;font-weight:900;padding:6px 9px;border-radius:99px;background:var(--lav);color:var(--purple);white-space:nowrap}
+  .settings-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0 14px}
+  .field label{display:block;font-size:11px;font-weight:850;color:#77738f;margin:0 0 7px}
+  .field select,.field input{width:100%;border:1px solid var(--line);background:var(--paper);color:var(--ink);padding:12px 12px;border-radius:12px;outline:none;font-size:13px;font-weight:750}
+  .field select:focus,.field input:focus{border-color:#a391f5;box-shadow:0 0 0 3px #a391f51c}
+  .setting-note{display:flex;align-items:flex-start;gap:8px;color:var(--muted);font-size:11px;line-height:1.6;background:var(--lav);padding:11px 13px;border-radius:12px}
+  .setting-note .bulb{font-size:15px;line-height:1}
+  .toggle-row{display:flex;align-items:center;justify-content:space-between;gap:12px;border-top:1px solid #f0eef7;padding-top:14px;margin-top:14px}
+  .toggle-copy strong{display:block;font-size:12px}.toggle-copy span{font-size:10px;color:var(--muted)}
+  .switch{width:43px;height:25px;border:0;border-radius:99px;background:#d8d5e5;padding:3px;flex:none;transition:.2s}
+  .switch:after{content:"";display:block;width:19px;height:19px;background:#fff;border-radius:50%;box-shadow:0 1px 4px #0002;transition:.2s}
+  .switch.on{background:var(--purple)}.switch.on:after{transform:translateX(18px)}
+  .primary{border:0;background:linear-gradient(110deg,#7457e8,#957df4);color:#fff;padding:14px 20px;border-radius:14px;font-weight:900;font-size:14px;box-shadow:0 8px 17px #765de532;transition:transform .15s,filter .15s}
+  .primary:hover{filter:brightness(1.04);transform:translateY(-1px)}.primary:active{transform:translateY(1px)}
+  .start-btn{width:100%;margin-top:16px;display:flex;align-items:center;justify-content:center;gap:9px}
+  .secondary{border:1px solid var(--line);background:#fff;color:#67637f;padding:10px 14px;border-radius:12px;font-size:12px;font-weight:850}
+  .secondary:hover{background:#f8f6ff;border-color:#d9d2fa}
+  .question-wrap{display:none}
+  .question-wrap.show{display:block}
+  .study-top{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px}
+  .round-label{font-size:12px;font-weight:900;color:#77738f}
+  .round-label strong{color:var(--purple)}
+  .progress-track{height:8px;background:#efedf7;border-radius:99px;overflow:hidden;flex:1;max-width:340px}
+  .progress-fill{height:100%;width:0;background:linear-gradient(90deg,#7b60ea,#b2a1ff);border-radius:99px;transition:width .35s}
+  .question-card{border-radius:24px;background:linear-gradient(160deg,#fbfaff,#f4f1ff);border:1px solid #e9e4ff;padding:clamp(23px,5vw,39px);text-align:center;min-height:286px;display:flex;flex-direction:column;justify-content:center;align-items:center;position:relative;overflow:hidden}
+  .question-card:before{content:"";position:absolute;width:180px;height:180px;border:1px solid #a995f51b;border-radius:50%;top:-115px;left:-48px}
+  .direction-label{font-size:10px;letter-spacing:.14em;color:#8a80b8;font-weight:950;margin-bottom:14px}
+  .question-word{font-size:clamp(27px,6vw,43px);line-height:1.32;font-weight:900;letter-spacing:-.035em;overflow-wrap:anywhere;max-width:100%}
+  .question-hint{font-size:12px;color:#9691ac;margin-top:9px;min-height:18px}
+  .exposure{font-size:10px;color:#918da6;background:#fff;padding:6px 10px;border-radius:99px;margin-top:18px;font-weight:800}
+  .answer-area{margin-top:16px;min-height:105px}
+  .reveal-btn{background:#fff;color:var(--purple);border:1px solid #ded7ff;padding:13px 24px;border-radius:13px;font-weight:900;font-size:13px;box-shadow:0 4px 12px #5541a40b}
+  .answer-box{display:none;text-align:center;background:#fff;border:1px solid #e9e4ff;padding:17px;border-radius:17px;animation:pop .22s ease}
+  .answer-box.show{display:block}
+  .answer-main{font-size:24px;font-weight:950;color:var(--purple);overflow-wrap:anywhere}
+  .answer-reading{font-size:12px;color:#9089ae;margin-top:3px}
+  .answer-note{font-size:11px;color:#74718a;margin-top:8px}
+  .grade-row{display:none;grid-template-columns:1fr 1fr;gap:11px;margin-top:14px}
+  .grade-row.show{display:grid}
+  .grade{border:0;padding:14px 10px;border-radius:14px;font-weight:900;font-size:13px;transition:.15s}
+  .grade:hover{transform:translateY(-2px)}
+  .grade.good{background:var(--mint);color:var(--green)}.grade.again{background:var(--yellow);color:var(--orange)}
+  .small-help{text-align:center;color:#a09bb2;font-size:10px;margin-top:10px}
+  .completion{display:none;text-align:center;padding:30px 18px}
+  .completion.show{display:block;animation:pop .25s ease}
+  .complete-icon{width:62px;height:62px;display:grid;place-items:center;border-radius:22px;background:var(--mint);font-size:29px;margin:0 auto 12px}
+  .completion h3{font-size:23px;margin:0 0 6px}.completion p{font-size:12px;color:var(--muted);margin:0 0 17px}
+  .complete-score{font-size:34px;font-weight:950;color:var(--purple);margin:7px 0 15px}
+  .completion-actions{display:flex;justify-content:center;gap:9px;flex-wrap:wrap}
+  .section{display:none}.section.active{display:block}
+  .list-toolbar{display:flex;gap:9px;align-items:center;margin:14px 0 16px;flex-wrap:wrap}
+  .search{flex:1;min-width:170px;border:1px solid var(--line);background:var(--paper);border-radius:12px;padding:11px 13px;outline:none;font-size:12px}
+  .filter-select{border:1px solid var(--line);border-radius:12px;padding:11px;background:#fff;color:#67637f;font-size:11px;font-weight:800}
+  .word-list{display:grid;gap:8px}
+  .word-row{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1.2fr) auto;align-items:center;gap:12px;padding:13px 14px;border:1px solid #efedf6;border-radius:15px;background:#fff}
+  .word-foreign{font-size:16px;font-weight:900;overflow-wrap:anywhere}.word-reading{font-size:10px;color:#9994ac;margin-top:2px}.word-ja{font-size:12px;font-weight:750;color:#68647e;overflow-wrap:anywhere}
+  .word-meta{display:flex;align-items:center;gap:5px;justify-content:flex-end;flex-wrap:wrap}
+  .mini-tag{font-size:9px;font-weight:850;padding:5px 7px;border-radius:99px;background:#f3f1f9;color:#817c97;white-space:nowrap}
+  .mini-tag.master{background:var(--mint);color:var(--green)}.mini-tag.retry{background:var(--yellow);color:var(--orange)}
+  .word-actions{display:flex;gap:5px;margin-left:3px}
+  .icon-btn{border:1px solid var(--line);background:#fff;color:#8a85a0;border-radius:9px;padding:6px 8px;font-size:10px;font-weight:800}
+  .empty{padding:30px;text-align:center;color:#8c879f;font-size:12px;background:#faf9fe;border-radius:15px}
+  .master-hero{background:linear-gradient(115deg,#e2f8ee,#f4fff9);border:1px solid #d7f0e4;border-radius:20px;padding:20px;margin-bottom:15px}
+  .master-hero strong{font-size:23px;color:var(--green)}.master-hero p{font-size:11px;color:#688c7c;margin:5px 0 0}
+  .add-panel{margin-top:20px;padding-top:17px;border-top:1px solid #efedf6}
+  .add-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:9px}
+  .add-grid input{min-width:0;width:100%;border:1px solid var(--line);border-radius:11px;padding:11px;font-size:12px;outline:none}
+  .add-actions{display:flex;gap:8px;margin-top:9px;align-items:center;flex-wrap:wrap}
+  .tiny-note{font-size:10px;color:#9994aa;line-height:1.5}
+  .tools-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:17px;padding-top:15px;border-top:1px solid #efedf6}
+  .file-input{display:none}
+  .toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,20px);opacity:0;background:#292642;color:#fff;padding:11px 17px;border-radius:99px;font-size:12px;font-weight:800;box-shadow:0 8px 25px #211c4240;pointer-events:none;transition:.25s;z-index:20;white-space:nowrap;max-width:calc(100vw - 24px);overflow:hidden;text-overflow:ellipsis}
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+  .footer{text-align:center;color:#aaa5b8;font-size:10px;margin-top:21px;line-height:1.7}
+  .hidden{display:none!important}
+  @keyframes pop{from{opacity:0;transform:translateY(7px) scale(.99)}to{opacity:1;transform:translateY(0) scale(1)}}
+  /* Polished motion + bulk editor */
+  :root{--ease:cubic-bezier(.2,.8,.2,1)}
+  html{scroll-behavior:smooth}
+  button,input,select,textarea{-webkit-tap-highlight-color:transparent}
+  button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #b8a9ff;outline-offset:2px}
+  .section.active{animation:sectionIn .42s var(--ease) both}
+  .hero{isolation:isolate}
+  .hero:before{content:"";position:absolute;width:230px;height:230px;border-radius:50%;right:4%;bottom:-175px;background:#fff2;filter:blur(2px);z-index:-1;animation:floatGlow 8s ease-in-out infinite alternate}
+  .stat,.panel,.word-row,.question-card,.reveal-btn,.secondary,.primary{transition:transform .24s var(--ease),box-shadow .24s var(--ease),border-color .24s var(--ease),background .24s var(--ease)}
+  .stat:hover{transform:translateY(-3px);box-shadow:0 12px 28px #38306b10}
+  .word-row:hover{border-color:#dcd4ff;box-shadow:0 7px 20px #5541a40b;transform:translateY(-1px)}
+  .question-card.enter{animation:cardEnter .46s var(--ease) both}
+  .question-word{transition:opacity .2s,transform .3s var(--ease)}
+  .answer-box.show{animation:answerIn .3s var(--ease) both}
+  .grade{box-shadow:0 5px 14px #34285e0a}
+  .grade.good:hover{box-shadow:0 9px 22px #21865f20}.grade.again:hover{box-shadow:0 9px 22px #bd781920}
+  .answer-reading,.word-reading{line-height:1.7}
+  .ipa-line,.word-ipa{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:.015em;color:#7b69b6}
+  .answer-ipa{font-size:12px;margin-top:5px;color:#7967b2;background:#f5f2ff;border-radius:9px;padding:5px 10px;display:inline-block}
+  .word-ipa{font-size:10px;margin-top:2px;overflow-wrap:anywhere}
+  .add-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .bulk-import{margin-top:20px;padding:18px;border-radius:18px;background:linear-gradient(145deg,var(--paper),var(--lav));border:1px solid var(--line)}
+  .bulk-head{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;margin-bottom:9px}
+  .bulk-title{font-size:14px;font-weight:950;margin:0}
+  .bulk-desc{font-size:11px;color:#85809d;line-height:1.65;margin:5px 0 12px}
+  .bulk-input{display:block;width:100%;min-height:132px;resize:vertical;border:1px solid var(--line);background:var(--paper);border-radius:14px;padding:13px 14px;color:#34314d;font:12px/1.8 ui-monospace,SFMono-Regular,Consolas,monospace;outline:none;tab-size:4;transition:border-color .2s,box-shadow .2s}
+  .bulk-input:focus{border-color:#a391f5;box-shadow:0 0 0 4px #a391f51c}
+  .bulk-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:10px}
+  .template-btn{display:inline-flex;align-items:center;gap:6px}
+  .bulk-preview{margin-top:13px;display:none}
+  .bulk-preview.show{display:block;animation:answerIn .25s var(--ease) both}
+  .preview-summary{font-size:11px;font-weight:850;color:#615b7d;margin-bottom:8px}
+  .preview-table{width:100%;border-collapse:separate;border-spacing:0;font-size:11px;background:#fff;border:1px solid #eae6f5;border-radius:12px;overflow:hidden}
+  .preview-table th,.preview-table td{text-align:left;padding:9px 10px;border-bottom:1px solid #f0edf7;overflow-wrap:anywhere}
+  .preview-table th{background:var(--lav);color:var(--muted);font-size:10px}
+  .preview-table tr:last-child td{border-bottom:0}
+  .preview-warnings{font-size:10px;color:#a56a26;margin-top:8px;line-height:1.6}
+  .bulk-commit{margin-top:10px}
+  .bulk-format{font-size:10px;color:#928da5;margin-top:9px;line-height:1.65}
+  .template-chip{font-size:10px;color:#7c6ab8;background:#eeeaff;padding:5px 8px;border-radius:99px;white-space:nowrap;font-weight:850}
+  .confetti-layer{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:50}
+  .confetti-bit{position:absolute;top:-14px;width:8px;height:13px;border-radius:3px;background:hsl(var(--hue),82%,68%);left:var(--x);animation:confettiFall var(--dur) cubic-bezier(.2,.7,.4,1) forwards;transform:rotate(var(--rot));opacity:.95}
+  @keyframes sectionIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+  @keyframes cardEnter{from{opacity:.25;transform:translateY(11px) scale(.985);filter:blur(2px)}to{opacity:1;transform:translateY(0) scale(1);filter:blur(0)}}
+  @keyframes answerIn{from{opacity:0;transform:translateY(8px) scale(.985)}to{opacity:1;transform:translateY(0) scale(1)}}
+  @keyframes floatGlow{from{transform:translate(-15px,0) scale(.9)}to{transform:translate(15px,-18px) scale(1.08)}}
+  @keyframes confettiFall{to{transform:translate3d(var(--drift),105vh,0) rotate(720deg);opacity:0}}
+  @media(max-width:680px){
+    .add-grid{grid-template-columns:1fr 1fr}
+    .add-grid input:last-child{grid-column:auto}
+    .bulk-import{padding:14px}
+    .bulk-head{align-items:center}
+    .preview-table th,.preview-table td{padding:8px 6px;font-size:10px}
+    .bulk-input{min-height:145px}
+  }
+  @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+  @media(max-width:680px){.app{padding:17px 13px 44px}.pill.hide-mobile{display:none}.brand-mark{width:43px;height:43px}.brand-name{font-size:10px}h1{font-size:18px}.hero{padding:20px;border-radius:22px}.stats{grid-template-columns:repeat(2,1fr);gap:8px}.stat{padding:11px 12px}.stat-value{font-size:19px}.panel{padding:17px;border-radius:20px}.settings-grid{grid-template-columns:1fr 1fr}.settings-grid .field:last-child{grid-column:1/-1}.word-row{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:7px}.word-meta{grid-column:1/-1;justify-content:flex-start}.add-grid{grid-template-columns:1fr 1fr}.add-grid input:last-child{grid-column:1/-1}.hero-line{align-items:center}.hero-level strong{font-size:23px}}
+  @media(max-width:390px){.nav-btn{font-size:11px;padding:11px 5px}.settings-grid{grid-template-columns:1fr}.settings-grid .field:last-child{grid-column:auto}.hero-level{display:none}.question-card{min-height:260px}.question-word{font-size:29px}}
+  @media(max-width:680px){.add-grid input:last-child{grid-column:auto}}
+
+  /* Language home and profile selector */
+  .home-screen{min-height:100vh;padding:34px 18px 46px;background:radial-gradient(circle at 8% 3%,#e8e3ff 0,transparent 24rem),radial-gradient(circle at 94% 87%,#dff5f0 0,transparent 23rem),#f8f7ff}
+  .home-wrap{max-width:1000px;margin:0 auto}
+  .home-top{display:flex;align-items:center;gap:16px;margin:5vh 0 12px}
+  .home-logo{width:58px;height:58px;border-radius:20px;display:grid;place-items:center;background:linear-gradient(145deg,#7457e8,#a895ff);color:#fff;font-size:28px;box-shadow:0 12px 28px #765de52b;flex:none}
+  .home-kicker{font-size:10px;font-weight:950;letter-spacing:.2em;color:#8371c7;margin-bottom:6px}
+  .home-top h1{font-size:clamp(22px,4vw,34px);letter-spacing:-.045em;margin:0;color:#292641}
+  .home-intro{font-size:13px;color:#85819c;line-height:1.8;margin:18px 0 26px;max-width:680px}
+  .mode-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+  .mode-card{position:relative;text-align:left;border:1px solid #eeebf7;background:#fff;border-radius:25px;padding:23px 21px 20px;min-height:244px;display:flex;flex-direction:column;align-items:flex-start;overflow:hidden;box-shadow:0 12px 34px #38306b0b;transition:transform .25s var(--ease),box-shadow .25s var(--ease),border-color .25s}
+  .mode-card:hover{transform:translateY(-5px);box-shadow:0 19px 42px #38306b15;border-color:#d9d1fb}
+  .mode-card:after{content:"";position:absolute;width:145px;height:145px;border-radius:50%;right:-50px;top:-56px;background:var(--orb);opacity:.65}
+  .ru-card{--orb:#eeeaff;--accent:#7457e8}.de-card{--orb:#e3f5ed;--accent:#268b69}.mix-card{--orb:#ffefd9;--accent:#b77735}
+  .mode-symbol{width:55px;height:55px;border-radius:18px;display:grid;place-items:center;background:var(--orb);color:var(--accent);font-size:25px;font-weight:950;margin-bottom:19px;position:relative;z-index:1}
+  .mode-name{font-size:20px;font-weight:950;letter-spacing:-.03em;color:#292641}
+  .mode-sub{font-size:9px;font-weight:900;letter-spacing:.11em;color:#9994ae;margin-top:5px}
+  .mode-meta{font-size:11px;color:#8b869f;margin-top:17px}
+  .mode-arrow{font-size:12px;font-weight:950;color:var(--accent);margin-top:auto;padding-top:17px}
+  .home-foot{display:flex;gap:17px;flex-wrap:wrap;color:#a39eb4;font-size:10px;margin-top:25px}
+  .home-return{padding:8px 11px!important;font-size:11px!important;white-space:nowrap}
+  .target-language-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 13px;background:#faf9ff;border:1px solid #efecf8;border-radius:12px;padding:10px 12px}
+  .target-language-row label{font-size:11px;font-weight:900;color:#77738f}
+  .target-language-row select{border:1px solid var(--line);background:#fff;border-radius:9px;padding:7px 10px;color:var(--ink);font-size:11px;font-weight:800}
+  .target-language-row span{font-size:10px;color:#9994aa}
+  .language-mini{font-size:9px;font-weight:900;background:#f1effa;color:#77708f;border-radius:99px;padding:4px 7px;display:inline-block;margin-bottom:5px}
+  @media(max-width:760px){.mode-grid{grid-template-columns:1fr;gap:11px}.mode-card{min-height:180px;padding:18px 19px}.mode-symbol{width:47px;height:47px;margin-bottom:12px}.mode-meta{margin-top:11px}.home-top{margin-top:3vh}.home-foot{gap:8px;flex-direction:column}}
+  @media(max-width:680px){.home-screen{padding:22px 14px 35px}.home-return{padding:7px 8px!important;font-size:10px!important}}
+
+
+  /* Four distinct language palettes + paired mix themes */
+  .home-section-label{font-size:10px;letter-spacing:.16em;font-weight:950;color:#9691a8;margin:0 0 12px 2px}
+  .mix-label{margin-top:30px}
+  .mix-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .zh-card{--orb:#fae5df;--accent:#b93635}
+  .ko-card{--orb:#e2ebf8;--accent:#315b91}
+  .rdmix-card{--orb:#eee4d5;--accent:#786044}
+  .ckmix-card{--orb:#e2edf0;--accent:#386f83}
+  .mode-card{min-height:215px}
+  .rdmix-card .mode-symbol{font-size:18px;letter-spacing:-.08em}
+  .ckmix-card .mode-symbol{font-size:19px}
+  .home-logo{background:linear-gradient(145deg,#28334b,#b83d43 52%,#d8b45e);font-family:serif}
+  .level-next{font-size:10px;letter-spacing:0;font-weight:800;opacity:.92;margin-top:7px}
+  .xp-track{height:5px;background:#ffffff38;border-radius:99px;overflow:hidden;margin-top:6px;width:145px}
+  .xp-fill{height:100%;width:0;background:#fff;border-radius:99px;transition:width .5s cubic-bezier(.2,.8,.2,1)}
+  .hero-level{min-width:145px}
+  body[data-theme="de"]{--bg:#f7f4ed;--paper:#fffefa;--ink:#292b2d;--muted:#89847c;--line:#e8e0d2;--purple:#a33d36;--purple2:#c69b3a;--lav:#f6ebd2;--mint:#e7efe2;--green:#536c4f;--yellow:#fbf0d5;--orange:#9a681b;background:radial-gradient(circle at 88% 5%,#efe3cf 0,transparent 27rem),var(--bg)}
+  body[data-theme="rdmix"]{--bg:#f5f3ee;--paper:#fffefa;--ink:#292c31;--muted:#85827d;--line:#e7e0d4;--purple:#8f4a4d;--purple2:#d0ac61;--lav:#f1e8de;--mint:#e2eee7;--green:#486d5a;--yellow:#f8efd9;--orange:#9a681b;background:radial-gradient(circle at 4% 0%,#e6e9e7 0,transparent 24rem),radial-gradient(circle at 96% 95%,#eee1cf 0,transparent 24rem),var(--bg)}
+  body[data-theme="zh"]{--bg:#fff7f0;--paper:#fffefd;--ink:#392c2a;--muted:#9a817b;--line:#f0dfd7;--purple:#b93635;--purple2:#e0a34f;--lav:#fae8e1;--mint:#e4f1e4;--green:#437b51;--yellow:#fff0d4;--orange:#a66a19;background:radial-gradient(circle at 88% 5%,#f8e0d5 0,transparent 27rem),var(--bg)}
+  body[data-theme="ko"]{--bg:#f2f6fb;--paper:#fff;--ink:#263447;--muted:#7e8b9d;--line:#e0e8f2;--purple:#345e92;--purple2:#7396c1;--lav:#e7eef8;--mint:#e0f0ed;--green:#34796f;--yellow:#fff2dc;--orange:#a46b24;background:radial-gradient(circle at 88% 5%,#e0eaf7 0,transparent 27rem),var(--bg)}
+  body[data-theme="ckmix"]{--bg:#f5f7f6;--paper:#fff;--ink:#27343a;--muted:#7c8989;--line:#e0e9e7;--purple:#3f7185;--purple2:#c65b57;--lav:#e5eff0;--mint:#e0f0e9;--green:#36745d;--yellow:#fff0d8;--orange:#a96d27;background:radial-gradient(circle at 8% 3%,#f7e6df 0,transparent 24rem),radial-gradient(circle at 93% 90%,#dcebf0 0,transparent 25rem),var(--bg)}
+  #appRoot[data-theme="de"] .hero{background:linear-gradient(115deg,#20252b 0%,#7d2929 56%,#c49a3d 100%);box-shadow:0 15px 35px #573c1e20}
+  #appRoot[data-theme="rdmix"] .hero{background:linear-gradient(115deg,#27323b 0%,#8e3543 49%,#d1ad5e 100%)}
+  #appRoot[data-theme="zh"] .hero{background:linear-gradient(115deg,#9f292f 0%,#c7473a 62%,#e6b75c 100%)}
+  #appRoot[data-theme="ko"] .hero{background:linear-gradient(115deg,#243c63 0%,#5279ad 68%,#b74c5a 100%)}
+  #appRoot[data-theme="ckmix"] .hero{background:linear-gradient(115deg,#be4148 0%,#e3b65e 48%,#315f86 100%)}
+  #appRoot[data-theme="de"] .brand-mark{background:linear-gradient(145deg,#20252b,#9e3734 65%,#c69b3a);box-shadow:0 8px 20px #9e37342e}
+  #appRoot[data-theme="rdmix"] .brand-mark{background:linear-gradient(145deg,#27323b,#923b46 55%,#d0ad61)}
+  #appRoot[data-theme="zh"] .brand-mark{background:linear-gradient(145deg,#a32c31,#d14d3c 65%,#e3b257)}
+  #appRoot[data-theme="ko"] .brand-mark{background:linear-gradient(145deg,#243f6a,#527caf 70%,#b34a5a)}
+  #appRoot[data-theme="ckmix"] .brand-mark{background:linear-gradient(145deg,#b83c45,#e4b65b 50%,#315d83)}
+  #appRoot[data-theme="de"] .hero:after{content:"ß"}
+  #appRoot[data-theme="rdmix"] .hero:after{content:"ÄЯ";font-size:130px;right:15px}
+  #appRoot[data-theme="zh"] .hero:after{content:"文"}
+  #appRoot[data-theme="ko"] .hero:after{content:"한"}
+  #appRoot[data-theme="ckmix"] .hero:after{content:"中한";font-size:118px;right:12px}
+  #appRoot[data-theme="de"] .primary{background:linear-gradient(110deg,#33383e,#9f3b34 60%,#c69b3a);box-shadow:0 8px 17px #7f482b29}
+  #appRoot[data-theme="rdmix"] .primary{background:linear-gradient(110deg,#29343d,#94404b 58%,#c7a653)}
+  #appRoot[data-theme="zh"] .primary{background:linear-gradient(110deg,#a92f34,#cf5540 70%,#e0a74f)}
+  #appRoot[data-theme="ko"] .primary{background:linear-gradient(110deg,#29466f,#527db4 75%,#ad5361)}
+  #appRoot[data-theme="ckmix"] .primary{background:linear-gradient(110deg,#b9434a,#d6a64e 52%,#3a6f8a)}
+  #appRoot[data-theme="de"] .question-card{background:linear-gradient(155deg,#fffdf8,#f4eddf);border-color:#eadfc9}
+  #appRoot[data-theme="rdmix"] .question-card{background:linear-gradient(155deg,#fffefa,#f0ece5);border-color:#e8dfd2}
+  #appRoot[data-theme="zh"] .question-card{background:linear-gradient(155deg,#fffdfa,#faeee8);border-color:#f1ddd5}
+  #appRoot[data-theme="ko"] .question-card{background:linear-gradient(155deg,#fff,#edf3fa);border-color:#dce7f3}
+  #appRoot[data-theme="ckmix"] .question-card{background:linear-gradient(155deg,#fff,#edf3f2);border-color:#dce9e8}
+  #appRoot[data-theme="de"] .answer-ipa{background:#f8f0df}
+  #appRoot[data-theme="zh"] .answer-ipa{background:#fff0e9}
+  #appRoot[data-theme="ko"] .answer-ipa{background:#edf3fb}
+  #appRoot[data-theme="ckmix"] .answer-ipa{background:#edf4f4}
+  #appRoot[data-theme="de"] .tag,#appRoot[data-theme="de"] .template-chip{background:#f5ead2;color:#886322}
+  #appRoot[data-theme="zh"] .tag,#appRoot[data-theme="zh"] .template-chip{background:#fae7df;color:#aa3a36}
+  #appRoot[data-theme="ko"] .tag,#appRoot[data-theme="ko"] .template-chip{background:#e7eef8;color:#345e92}
+  #appRoot[data-theme="ckmix"] .tag,#appRoot[data-theme="ckmix"] .template-chip{background:#e3eeee;color:#3d6e7d}
+  #appRoot[data-theme="de"] .progress-fill{background:linear-gradient(90deg,#a43c35,#c9a047)}
+  #appRoot[data-theme="zh"] .progress-fill{background:linear-gradient(90deg,#b83135,#e2ae53)}
+  #appRoot[data-theme="ko"] .progress-fill{background:linear-gradient(90deg,#315c91,#9c5366)}
+  #appRoot[data-theme="ckmix"] .progress-fill{background:linear-gradient(90deg,#b9444c,#d3a64e,#467e91)}
+  #appRoot[data-theme="de"] .word-row:hover{border-color:#e0cda4}
+  #appRoot[data-theme="zh"] .word-row:hover{border-color:#ebc7bb}
+  #appRoot[data-theme="ko"] .word-row:hover{border-color:#c9d9eb}
+  #appRoot[data-theme="ckmix"] .word-row:hover{border-color:#cbdedc}
+  .install-note{position:fixed;inset:0;background:#18202b78;z-index:80;display:grid;place-items:center;padding:20px}
+  .install-note-card{background:#fff;border-radius:22px;max-width:440px;width:100%;padding:23px;box-shadow:0 22px 65px #1115;color:#2a2d36}
+  .install-note-card h3{margin:0 0 9px;font-size:17px}.install-note-card p{font-size:12px;line-height:1.8;color:#6f7480;margin:0 0 14px}
+  .install-note-card .secondary{margin-top:5px}
+  @media(max-width:760px){.mode-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.mix-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.mode-card{min-height:186px;padding:17px 15px}.mode-name{font-size:17px}.mode-sub{font-size:8px}}
+  @media(max-width:430px){.mode-grid,.mix-grid{grid-template-columns:1fr}.mode-card{min-height:150px}.home-section-label{margin-top:8px}.hero-level{min-width:120px}.xp-track{width:120px}}
+
+
+  #appRoot .top-nav{background:var(--lav)}
+  #appRoot .stat{background:var(--paper)}
+  #appRoot .setting-note{color:var(--muted)}
+  #appRoot .field label{color:var(--muted)}
+  #appRoot .direction-label{color:var(--purple)}
+  #appRoot .answer-main{color:var(--purple)}
+  #appRoot .answer-ipa{color:var(--purple);background:var(--lav)}
+  #appRoot .secondary:hover{background:var(--lav);border-color:var(--line)}
+  #appRoot .preview-table th{background:var(--lav);color:var(--muted)}
+  #appRoot .template-chip{background:var(--lav);color:var(--purple)}
+  @media(max-width:390px){.header-right{gap:5px}.home-return{padding:6px 8px!important;font-size:10px!important}.hero-level{min-width:112px}.xp-track{width:112px}}
+
+
+  /* Vocabulary health bars on the language selector */
+  .mode-card{min-height:300px}
+  .home-progress{position:relative;z-index:1;width:100%;margin-top:12px;display:grid;gap:9px}
+  .home-progress-head{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin-bottom:5px}
+  .home-progress-label{font-size:9px;font-weight:850;color:#8b869f;letter-spacing:.03em}
+  .home-progress-value{font-size:13px;font-weight:950;color:var(--accent);font-variant-numeric:tabular-nums}
+  .home-progress-track{height:7px;background:#eeedf2;border-radius:99px;overflow:hidden}
+  .home-progress-fill{height:100%;width:0;border-radius:99px;background:var(--accent);transition:width .65s cubic-bezier(.2,.8,.2,1)}
+  .home-progress-split{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .home-mini-head{display:flex;justify-content:space-between;align-items:baseline;gap:5px;margin-bottom:4px}
+  .home-mini-head span{font-size:8px;font-weight:850;color:#9893a5;white-space:nowrap}
+  .home-mini-head b{font-size:10px;font-weight:950;color:#5f5a70;font-variant-numeric:tabular-nums}
+  .home-mini-track{height:5px;background:#f0eff3;border-radius:99px;overflow:hidden}
+  .home-mini-fill{height:100%;border-radius:99px;transition:width .65s cubic-bezier(.2,.8,.2,1)}
+  .home-mini-fill.correct{background:#54a989}
+  .home-mini-fill.missed{background:#df7772}
+  .home-progress-counts{font-size:8px;color:#aaa5b4;line-height:1.5;font-weight:750}
+  .settings-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+  @media(max-width:760px){.mode-card{min-height:280px}.settings-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media(max-width:430px){.mode-card{min-height:270px}.settings-grid{grid-template-columns:1fr}}
+
+</style>
+</head>
+<body>
+<section class="home-screen" id="homeScreen">
+  <div class="home-wrap">
+    <div class="home-top"><div class="home-logo">語</div><div><div class="home-kicker">VOCAB LAB · LANGUAGE STUDIO</div><h1>昨日の自分より、一歩だけ。</h1></div></div>
+    <p class="home-intro">今日はどの言語を育てる？ 単語・習得状況・学習記録はそれぞれ独立して保存。混合モードも、言語グループごとに分けているよ。</p>
+    <div class="home-section-label">SINGLE LANGUAGE · ひとつの言語に集中</div>
+    <div class="mode-grid">
+      <button class="mode-card ru-card" data-mode="ru"><span class="mode-symbol">Я</span><span class="mode-name">ロシア語</span><span class="mode-sub">РУССКИЙ · CYRILLIC</span><span class="mode-meta" id="homeRuMeta">45語 · 学習記録</span>
+    <div class="home-progress" id="homeRuProgress"></div><span class="mode-arrow">学習を始める →</span></button>
+      <button class="mode-card de-card" data-mode="de"><span class="mode-symbol">Ä</span><span class="mode-name">ドイツ語</span><span class="mode-sub">DEUTSCH · GERMAN</span><span class="mode-meta" id="homeDeMeta">53語 · 学習記録</span>
+    <div class="home-progress" id="homeDeProgress"></div><span class="mode-arrow">学習を始める →</span></button>
+      <button class="mode-card zh-card" data-mode="zh"><span class="mode-symbol">中</span><span class="mode-name">中国語</span><span class="mode-sub">中文 · 简体字 · MANDARIN</span><span class="mode-meta" id="homeZhMeta">30語 · 学習記録</span>
+    <div class="home-progress" id="homeZhProgress"></div><span class="mode-arrow">学習を始める →</span></button>
+      <button class="mode-card ko-card" data-mode="ko"><span class="mode-symbol">한</span><span class="mode-name">韓国語</span><span class="mode-sub">한국어 · HANGUL</span><span class="mode-meta" id="homeKoMeta">30語 · 学習記録</span>
+    <div class="home-progress" id="homeKoProgress"></div><span class="mode-arrow">学習を始める →</span></button>
+    </div>
+    <div class="home-section-label mix-label">MIX MODE · 2言語を横断して復習</div>
+    <div class="mode-grid mix-grid">
+      <button class="mode-card rdmix-card" data-mode="rdmix"><span class="mode-symbol">ЯÄ</span><span class="mode-name">欧州言語ミックス</span><span class="mode-sub">РУССКИЙ × DEUTSCH</span><span class="mode-meta" id="homeRDMixMeta">ロシア語＋ドイツ語</span>
+    <div class="home-progress" id="homeRDMixProgress"></div><span class="mode-arrow">2言語で学ぶ →</span></button>
+      <button class="mode-card ckmix-card" data-mode="ckmix"><span class="mode-symbol">中文</span><span class="mode-name">東アジア言語ミックス</span><span class="mode-sub">中文 × 한국어</span><span class="mode-meta" id="homeCKMixMeta">中国語＋韓国語</span>
+    <div class="home-progress" id="homeCKMixProgress"></div><span class="mode-arrow">2言語で学ぶ →</span></button>
+    </div>
+    <div class="home-foot"><span>✧ 学習記録はこのブラウザに保存</span><span>✧ 混合モードでも単語ごとの習得状況は共通</span><span>✧ スマホにインストールしてオフラインでも使える</span></div>
+  </div>
+</section>
+<div class="app hidden" id="appRoot">
+  <header>
+    <div class="brand">
+      <div class="brand-mark">Я</div>
+      <div><div class="brand-name">РУССКИЙ · VOCAB LAB</div><h1>ロシア語 単語ラボ</h1></div>
+    </div>
+    <div class="header-right">
+      <button class="secondary home-return" id="installButton" type="button" aria-label="アプリをインストール">↓ アプリ化</button><button class="secondary home-return" id="homeButton" type="button">⌂ ホーム</button>
+      <div class="pill"><strong id="headerXp">0</strong> XP</div>
+      <div class="pill hide-mobile">🔥 <strong id="headerStreak">0</strong>日連続</div>
+    </div>
+  </header>
+
+  <nav class="top-nav" aria-label="メインメニュー">
+    <button class="nav-btn active" data-tab="study">✦ 学習する</button>
+    <button class="nav-btn" data-tab="words">▤ 単語リスト</button>
+    <button class="nav-btn" data-tab="mastered">★ 完全習得</button>
+  </nav>
+
+  <div class="hero">
+    <div class="hero-kicker">МАЛЕНЬКИЙ ШАГ · EVERY DAY</div>
+    <div class="hero-line">
+      <div><h2>少しずつ、「わかる」を増やそう。</h2><p>知らない単語ばかりにしない。昨日の自分より一歩だけ。</p></div>
+      <div class="hero-level"><strong id="heroLevel">Lv. 1</strong><span>YOUR LEVEL</span><div class="level-next" id="levelRemaining">次のレベルまであと100 XP</div><div class="xp-track"><div class="xp-fill" id="xpProgress"></div></div></div>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><div class="stat-label">完全に覚えた単語</div><div class="stat-value" id="statMastered">0<small>語</small></div></div>
+    <div class="stat"><div class="stat-label">一度は正解した単語</div><div class="stat-value" id="statKnown">0<small>語</small></div></div>
+    <div class="stat"><div class="stat-label">今日の出題</div><div class="stat-value" id="statToday">0<small>問</small></div></div>
+    <div class="stat"><div class="stat-label">学習した単語</div><div class="stat-value" id="statSeen">0<small>語</small></div></div>
+  </div>
+
+  <main>
+    <section class="section active" id="studySection">
+      <div class="panel" id="setupPanel">
+        <div class="panel-head">
+          <div><h2 class="panel-title">今日のラウンドを設定</h2><div class="panel-sub">気分に合わせて、無理のない量から。</div></div>
+          <span class="tag">YOUR PACE</span>
+        </div>
+        <div class="settings-grid">
+          <div class="field"><label for="roundSize">1ラウンドの問題数</label><select id="roundSize"><option>5</option><option selected>10</option><option>15</option><option>20</option><option>25</option></select></div>
+          <div class="field"><label for="direction">出題方向</label><select id="direction"><option value="mix">おまかせ（両方向）</option><option value="ja-foreign">日本語 → 外国語</option><option value="foreign-ja">外国語 → 日本語</option></select></div>
+          <div class="field"><label for="newLimit">新しい単語（1ラウンド）</label><select id="newLimit"><option value="0">0語・復習だけ</option><option value="1" selected>最大1語</option><option value="2">最大2語</option><option value="3">最大3語</option><option value="5">最大5語</option></select></div><div class="field"><label for="focusMode">出題モード</label><select id="focusMode"><option value="all">通常（おすすめ）</option><option value="missed3">3回以上ミスした単語だけ</option><option value="mastered">完全習得した単語だけ</option></select></div></div>
+        <div class="setting-note"><span class="bulb">💡</span><span id="smartNote">最初は、これまで学習した基礎語を中心に出題。次のラウンドからは、出題済みの単語を優先して復習し、新しい単語は少しずつ混ぜるよ。</span></div>
+        <div class="toggle-row">
+          <div class="toggle-copy"><strong>一度正解した単語だけモード</strong><span>一度「覚えた」を押した単語にしぼって出題</span></div>
+          <button class="switch" id="onceCorrectToggle" role="switch" aria-checked="false" aria-label="一度正解した単語だけモード"></button>
+        </div>
+        <button class="primary start-btn" id="startBtn">この設定でスタート <span>→</span></button>
+      </div>
+
+      <div class="question-wrap" id="questionWrap">
+        <div class="study-top">
+          <div class="round-label">ROUND <strong id="roundProgress">1 / 10</strong></div>
+          <div class="progress-track"><div class="progress-fill" id="roundBar"></div></div>
+          <button class="secondary" id="quitRound" style="padding:7px 10px">終了</button>
+        </div>
+        <div class="question-card" id="questionCard">
+          <div class="direction-label" id="directionLabel">日本語 → ロシア語</div>
+          <div class="question-word" id="questionWord">私</div>
+          <div class="question-hint" id="questionHint"></div>
+          <div class="exposure" id="exposureCount">この単語帳での出題 0回</div>
+        </div>
+        <div class="answer-area">
+          <div style="text-align:center" id="revealArea"><button class="reveal-btn" id="revealBtn">答えを見る　⌄</button></div>
+          <div class="answer-box" id="answerBox">
+            <div class="answer-main" id="answerMain">я</div>
+            <div class="answer-reading" id="answerReading">カタカナ：ヤー</div>
+            <div class="answer-ipa" id="answerIPA">IPA：[ja]</div>
+            <div class="answer-note" id="answerNote"></div>
+          </div>
+          <div class="grade-row" id="gradeRow">
+            <button class="grade good" id="knowBtn">✓ 覚えた！</button>
+            <button class="grade again" id="againBtn">↻ まだ不安</button>
+          </div>
+          <div class="small-help" id="studyHelp">答えを確認して、自分の感覚で選ぼう。間違えてもペナルティはないよ。</div>
+        </div>
+      </div>
+
+      <div class="panel completion" id="completionPanel">
+        <div class="complete-icon">🎉</div>
+        <h3 id="completeTitle">ラウンドクリア！</h3>
+        <p id="completeMessage">今日も一歩前進。</p>
+        <div class="complete-score" id="completeScore">+100 XP</div>
+        <div class="completion-actions"><button class="primary" id="againRoundBtn">もう1ラウンド →</button><button class="secondary" id="backSetupBtn">設定を変える</button></div>
+      </div>
+    </section>
+
+    <section class="section" id="wordsSection">
+      <div class="panel">
+        <div class="panel-head"><div><h2 class="panel-title">単語コレクション</h2><div class="panel-sub">出題回数・正解回数・習得状況をチェック。</div></div><span class="tag" id="wordCountTag">0 WORDS</span></div>
+        <div class="list-toolbar"><input class="search" id="wordSearch" type="search" placeholder="単語や意味を検索…"><select class="filter-select" id="wordFilter"><option value="all">すべて</option><option value="unseen">未出題</option><option value="seen">出題済み</option><option value="correct">一度正解</option><option value="review">復習が必要</option><option value="mastered">完全習得</option></select></div>
+        <div class="word-list" id="wordList"></div>
+        <div class="add-panel">
+          <div class="panel-head" style="margin-bottom:10px"><div><h3 class="panel-title" style="font-size:14px">＋ 単語を追加</h3><div class="panel-sub">自分の教材に出てきた単語も登録できるよ。</div></div></div>
+          <div class="target-language-row" id="targetLanguageRow"><label for="targetLanguage">登録先の言語</label><select id="targetLanguage"></select><span>混合モードでは、ここで登録先を選べるよ。</span></div>
+          <div class="add-grid"><input id="newForeign" placeholder="外国語（例：дом / das Buch）"><input id="newJapanese" placeholder="日本語（例：猫）"><input id="newReading" placeholder="読み（カタカナ・ピンイン等）"><input id="newIPA" placeholder="IPA（例：[ˈkoʂkə]）"></div>
+          <div class="add-actions"><button class="primary" id="addWordBtn" style="padding:10px 15px;font-size:12px">単語を追加</button><span class="tiny-note">読みとIPAは後からでも追加できるよ。</span></div>
+        </div>
+        <div class="bulk-import">
+          <div class="bulk-head"><div><h3 class="bulk-title">⚡ タブ区切りで一括追加</h3><p class="bulk-desc">Excel・Googleスプレッドシートなどから、そのまま貼り付けOK。貼り付けると自動解析して、登録前にプレビューするよ。</p></div><span class="template-chip">4列フォーマット</span></div>
+          <textarea class="bulk-input" id="bulkInput" spellcheck="false" autocapitalize="off" placeholder="ここにタブ区切りの単語データを貼り付け
+例：Я́блоко    りんご    ヤーブラカ    [ˈjabɫəkə]"></textarea>
+          <div class="bulk-actions"><button class="secondary template-btn" id="copyTemplateBtn">▣ テンプレートをコピー</button><button class="secondary" id="insertTemplateBtn">例を入力欄に入れる</button><button class="secondary" id="clearBulkBtn">クリア</button></div>
+          <div class="bulk-format">列の順番：<b>外国語 → 日本語 → 読み（カタカナ・ピンイン等） → IPA</b>。1行につき1単語。IPAは「[ˈjabɫəkə]」のように入力。3列目の末尾に「ヤーブラカ[ˈjabɫəkə]」とまとめて書いてもOK。</div>
+          <div class="bulk-preview" id="bulkPreview"></div>
+        </div>
+        <div class="tools-row"><button class="secondary" id="exportBtn">↓ 学習データを書き出す</button><button class="secondary" id="importBtn">↑ データを読み込む</button><input type="file" class="file-input" id="importFile" accept="application/json,.json"><span class="tiny-note">別の言語の単語セットも、同じ形式のJSONを読み込めば切り替えられる設計。</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="masteredSection">
+      <div class="panel">
+        <div class="panel-head"><div><h2 class="panel-title">完全習得した単語</h2><div class="panel-sub">しっかり覚えた単語のコレクション。</div></div><span class="tag">MY TROPHY</span></div>
+        <div class="master-hero"><strong id="masterBigCount">0語</strong><p>「覚えた！」を3回積み重ねると、ここに仲間入り。自分で習得・解除することもできるよ。</p></div>
+        <div class="word-list" id="masteredList"></div>
+      </div>
+    </section>
+  </main>
+  <div class="footer">ONE SMALL STEP — 大切なのは、完璧な一日より、また戻ってこられること。<br>単語データと学習記録は言語ごとにこのブラウザ内へ保存されます。IPAは各言語の標準的な発音の目安です。</div>
+</div>
+<div class="toast" id="toast"></div>
+<div class="confetti-layer" id="confettiLayer" aria-hidden="true"></div>
+
+<div class="install-note hidden" id="installHelp" role="dialog" aria-modal="true" aria-labelledby="installHelpTitle"><div class="install-note-card"><h3 id="installHelpTitle">VOCAB LABをアプリとして使う</h3><p><b>Android（Chrome）</b><br>このアプリをHTTPSのアドレスで開き、右上の「︙」→「アプリをインストール」または「ホーム画面に追加」を選んでね。</p><p><b>iPhone / iPad（Safari）</b><br>共有ボタン →「ホーム画面に追加」を選ぶと、アイコンから起動できるよ。</p><p>インストール機能を使うには、HTML・manifest・アイコン・sw.jsを同じフォルダ構成でHTTPS上に置く必要があるよ。ZIP版に必要なファイルをまとめてあるよ。</p><button class="primary" id="closeInstallHelp" style="width:100%">閉じる</button></div></div>
+<script>
+(() => {
+  'use strict';
+  const LEGACY_RU_KEY = 'russian_vocab_lab_v1';
+  const PROFILE_KEYS = {ru:'vocab_lab_profile_ru_v2',de:'vocab_lab_profile_de_v2',zh:'vocab_lab_profile_zh_v1',ko:'vocab_lab_profile_ko_v1'};
+  const MIX_KEYS = {rdmix:'vocab_lab_mix_rd_v1',ckmix:'vocab_lab_mix_ck_v1'};
+  const LEGACY_MIX_KEY = 'vocab_lab_mix_meta_v2';
+  const $ = id => document.getElementById(id);
+  const now = () => Date.now();
+  const todayKey = () => { const d=new Date(); return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`; };
+  const dayDiff = (a,b) => Math.round((new Date(`${b}T00:00:00`)-new Date(`${a}T00:00:00`))/86400000);
+  const LANG = {
+    ru:{name:'ロシア語',native:'РУССКИЙ',symbol:'Я',readingLabel:'カタカナ'},
+    de:{name:'ドイツ語',native:'DEUTSCH',symbol:'Ä',readingLabel:'カタカナ'},
+    zh:{name:'中国語',native:'中文',symbol:'中',readingLabel:'ピンイン'},
+    ko:{name:'韓国語',native:'한국어',symbol:'한',readingLabel:'カタカナ'}
+  };
+  const MODE_INFO = {
+    ru:{title:'ロシア語 単語ラボ',brand:'РУССКИЙ · VOCAB LAB',theme:'ru',codes:['ru'],symbol:'Я',kicker:'РУССКИЙ · LITTLE BY LITTLE'},
+    de:{title:'ドイツ語 単語ラボ',brand:'DEUTSCH · VOCAB LAB',theme:'de',codes:['de'],symbol:'Ä',kicker:'DEUTSCH · SCHRITT FÜR SCHRITT'},
+    zh:{title:'中国語 単語ラボ',brand:'中文 · VOCAB LAB',theme:'zh',codes:['zh'],symbol:'中',kicker:'中文 · 一步一步'},
+    ko:{title:'韓国語 単語ラボ',brand:'한국어 · VOCAB LAB',theme:'ko',codes:['ko'],symbol:'한',kicker:'한국어 · 한 걸음씩'},
+    rdmix:{title:'欧州言語ミックス',brand:'РУССКИЙ × DEUTSCH',theme:'rdmix',codes:['ru','de'],symbol:'ЯÄ',kicker:'EUROPEAN LANGUAGE MIX'},
+    ckmix:{title:'東アジア言語ミックス',brand:'中文 × 한국어',theme:'ckmix',codes:['zh','ko'],symbol:'中한',kicker:'EAST ASIAN LANGUAGE MIX'}
+  };
+  const SEED_RU = [
+    {id:'ru01',foreign:'я',japanese:'私',reading:'ヤー',ipa:'ja',note:'一人称の代名詞',core:true},{id:'ru02',foreign:'ты',japanese:'君・あなた',reading:'トゥィ',ipa:'tɨ',note:'親しい相手に使う「あなた」',core:true},{id:'ru03',foreign:'он',japanese:'彼',reading:'オーン',ipa:'on',note:'男性を指す代名詞',core:true},{id:'ru04',foreign:'она',japanese:'彼女',reading:'アナー',ipa:'ɐˈna',note:'女性を指す代名詞',core:true},{id:'ru05',foreign:'мы',japanese:'私たち',reading:'ムィ',ipa:'mɨ',note:'一人称複数',core:true},{id:'ru06',foreign:'вы',japanese:'あなた・あなたたち',reading:'ヴィ',ipa:'vɨ',note:'丁寧な「あなた」にも使う',core:true},{id:'ru07',foreign:'они',japanese:'彼ら・彼女ら',reading:'アニー',ipa:'ɐˈnʲi',note:'三人称複数',core:true},{id:'ru08',foreign:'студе́нт',japanese:'男子学生・男性の学生',reading:'ストゥヂェーント',ipa:'stʊˈdʲent',note:'男性名詞',core:true},{id:'ru09',foreign:'студе́нтка',japanese:'女子学生・女性の学生',reading:'ストゥヂェーントカ',ipa:'stʊˈdʲentkə',note:'女性名詞',core:true},{id:'ru10',foreign:'япо́нец',japanese:'日本人男性',reading:'イポーニェツ',ipa:'jɪˈponʲɪts',note:'男性名詞',core:true},{id:'ru11',foreign:'япо́нка',japanese:'日本人女性',reading:'イポーンカ',ipa:'jɪˈponkə',note:'女性名詞',core:true},{id:'ru12',foreign:'ру́сский',japanese:'ロシア人男性・ロシア語（形容詞形）',reading:'ルースキイ',ipa:'ˈruskʲɪj',note:'文脈によって意味が変わる',core:true},{id:'ru13',foreign:'жить',japanese:'住む・生きる',reading:'ジーチ',ipa:'ʐɨtʲ',note:'動詞の不定形',core:true},{id:'ru14',foreign:'живу́',japanese:'私は住んでいる・生きている',reading:'ジヴー',ipa:'ʐɨˈvu',note:'жить の「私は」の形',core:true},{id:'ru15',foreign:'говори́ть',japanese:'話す・言う',reading:'ガヴァリーチ',ipa:'ɡəvɐˈrʲitʲ',note:'動詞の不定形',core:true},{id:'ru16',foreign:'говорю́',japanese:'私は話す',reading:'ガヴァリュー',ipa:'ɡəvɐˈrʲu',note:'говорить の「私は」の形',core:true},{id:'ru17',foreign:'люби́ть',japanese:'愛する・好きである',reading:'リュビーチ',ipa:'lʲʊˈbʲitʲ',note:'動詞の不定形',core:true},{id:'ru18',foreign:'люблю́',japanese:'私は好きだ・愛している',reading:'リュブリュー',ipa:'lʲʊˈblʲu',note:'любить の「私は」の形',core:true},{id:'ru19',foreign:'по-ру́сски',japanese:'ロシア語で',reading:'パ・ルースキ',ipa:'pɐˈruskʲɪ',note:'言語の言い方を表す副詞',core:true},{id:'ru20',foreign:'о́чень',japanese:'とても',reading:'オーチン',ipa:'ˈotɕɪnʲ',note:'副詞',core:true},{id:'ru21',foreign:'мно́го',japanese:'たくさん・多く',reading:'ムノーガ',ipa:'ˈmnoɡə',note:'数量を表す語',core:true},{id:'ru22',foreign:'не',japanese:'〜ではない・〜しない',reading:'ニェ',ipa:'nʲe',note:'否定を表す語',core:true},{id:'ru23',foreign:'да',japanese:'はい',reading:'ダー',ipa:'da',note:'肯定の返事'},{id:'ru24',foreign:'нет',japanese:'いいえ・ない',reading:'ニェート',ipa:'nʲet',note:'否定の返事'},{id:'ru25',foreign:'приве́т',japanese:'やあ・こんにちは（くだけた表現）',reading:'プリヴィェート',ipa:'prʲɪˈvʲet',note:'親しい相手への挨拶'},{id:'ru26',foreign:'здра́вствуйте',japanese:'こんにちは（丁寧な表現）',reading:'ズドラーストヴィチェ',ipa:'ˈzdrastvʊjtʲɪ',note:'丁寧な挨拶'},{id:'ru27',foreign:'спаси́бо',japanese:'ありがとう',reading:'スパシーバ',ipa:'spɐˈsʲibə',note:'感謝の表現'},{id:'ru28',foreign:'пожа́луйста',japanese:'どうぞ・お願いします・どういたしまして',reading:'パジャールスタ',ipa:'pɐˈʐalʊstə',note:'依頼にも返答にも使う'},{id:'ru29',foreign:'до свида́ния',japanese:'さようなら',reading:'ダ・スヴィダーニヤ',ipa:'də svʲɪˈdanʲɪjə',note:'別れの挨拶'},{id:'ru30',foreign:'язы́к',japanese:'言語・舌',reading:'イズィーク',ipa:'jɪˈzɨk',note:'男性名詞'},{id:'ru31',foreign:'Япо́ния',japanese:'日本',reading:'イポーニヤ',ipa:'jɪˈponʲɪjə',note:'国名・女性名詞'},{id:'ru32',foreign:'дом',japanese:'家',reading:'ドーム',ipa:'dom',note:'男性名詞'},{id:'ru33',foreign:'кни́га',japanese:'本',reading:'クニーガ',ipa:'ˈknʲiɡə',note:'女性名詞'},{id:'ru34',foreign:'вода́',japanese:'水',reading:'ヴァダー',ipa:'vɐˈda',note:'女性名詞'},{id:'ru35',foreign:'друг',japanese:'友人（男性）',reading:'ドゥルーク',ipa:'druk',note:'男性名詞'},{id:'ru36',foreign:'подру́га',japanese:'友人（女性）',reading:'パドルーガ',ipa:'pɐˈdruɡə',note:'女性名詞'},{id:'ru37',foreign:'хорошо́',japanese:'よく・良い',reading:'ハラショー',ipa:'xərɐˈʂo',note:'副詞としても使う'},{id:'ru38',foreign:'пло́хо',japanese:'悪く・良くない',reading:'プローハ',ipa:'ˈploxə',note:'副詞'},{id:'ru39',foreign:'чита́ть',japanese:'読む',reading:'チターチ',ipa:'tɕɪˈtatʲ',note:'動詞の不定形'},{id:'ru40',foreign:'писа́ть',japanese:'書く',reading:'ピサーチ',ipa:'pʲɪˈsatʲ',note:'動詞の不定形'},{id:'ru41',foreign:'знать',japanese:'知っている',reading:'ズナーチ',ipa:'znatʲ',note:'動詞の不定形'},{id:'ru42',foreign:'понима́ть',japanese:'理解する',reading:'パニマーチ',ipa:'pənʲɪˈmatʲ',note:'動詞の不定形'},{id:'ru43',foreign:'шко́ла',japanese:'学校',reading:'シュコーラ',ipa:'ˈʂkolə',note:'女性名詞'},{id:'ru44',foreign:'ма́ма',japanese:'お母さん',reading:'マーマ',ipa:'ˈmamə',note:'女性名詞'},{id:'ru45',foreign:'па́па',japanese:'お父さん',reading:'パーパ',ipa:'ˈpapə',note:'男性名詞'}
+  ];
+  const SEED_DE = [
+    {id:'de01',foreign:'ich',japanese:'私',reading:'イヒ',ipa:'ɪç',note:'一人称単数の人称代名詞',core:true},
+    {id:'de02',foreign:'du',japanese:'君・あなた',reading:'ドゥー',ipa:'duː',note:'親しい相手への二人称単数',core:true},
+    {id:'de03',foreign:'er',japanese:'彼',reading:'エーア',ipa:'eːɐ̯',note:'三人称・男性',core:true},
+    {id:'de04',foreign:'sie',japanese:'彼女・彼ら',reading:'ズィー',ipa:'ziː',note:'文脈により「彼女」または「彼ら」',core:true},
+    {id:'de05',foreign:'es',japanese:'それ',reading:'エス',ipa:'ɛs',note:'三人称・中性',core:true},
+    {id:'de06',foreign:'wir',japanese:'私たち',reading:'ヴィーア',ipa:'viːɐ̯',note:'一人称複数',core:true},
+    {id:'de07',foreign:'ihr',japanese:'君たち',reading:'イーア',ipa:'iːɐ̯',note:'親しい相手への二人称複数',core:true},
+    {id:'de08',foreign:'Sie',japanese:'あなた（敬称）・あなたたち（敬称）',reading:'ズィー',ipa:'ziː',note:'文頭以外でも大文字で書く敬称',core:true},
+    {id:'de09',foreign:'sein',japanese:'〜である・いる',reading:'ザイン',ipa:'zaɪ̯n',note:'動詞の原形',core:true},
+    {id:'de10',foreign:'bin',japanese:'私は〜です・います',reading:'ビン',ipa:'bɪn',note:'sein の ich に対応する形',core:true},
+    {id:'de11',foreign:'bist',japanese:'君は〜です・います',reading:'ビスト',ipa:'bɪst',note:'sein の du に対応する形',core:true},
+    {id:'de12',foreign:'ist',japanese:'彼・彼女・それは〜です',reading:'イスト',ipa:'ɪst',note:'sein の er/sie/es に対応する形',core:true},
+    {id:'de13',foreign:'sind',japanese:'私たちは〜です・あなたは〜です（敬称）',reading:'ズィント',ipa:'zɪnt',note:'sein の wir / Sie などに対応する形',core:true},
+    {id:'de14',foreign:'haben',japanese:'持っている',reading:'ハーベン',ipa:'ˈhaːbn̩',note:'動詞の原形',core:true},
+    {id:'de15',foreign:'habe',japanese:'私は持っている',reading:'ハーベ',ipa:'ˈhaːbə',note:'haben の ich に対応する形',core:true},
+    {id:'de16',foreign:'hast',japanese:'君は持っている',reading:'ハスト',ipa:'hast',note:'haben の du に対応する形'},
+    {id:'de17',foreign:'hat',japanese:'彼・彼女・それは持っている',reading:'ハート',ipa:'hat',note:'haben の er/sie/es に対応する形'},
+    {id:'de18',foreign:'nicht',japanese:'〜ではない・〜しない',reading:'ニヒト',ipa:'nɪçt',note:'文や動詞などを否定する語',core:true},
+    {id:'de19',foreign:'kein',japanese:'ひとつも〜ない（男性・中性形）',reading:'カイン',ipa:'kaɪ̯n',note:'名詞を否定する冠詞類',core:true},
+    {id:'de20',foreign:'keine',japanese:'ひとつも〜ない（女性・複数形）',reading:'カイネ',ipa:'ˈkaɪ̯nə',note:'kein の女性・複数形',core:true},
+    {id:'de21',foreign:'in',japanese:'〜の中に・〜の中で',reading:'イン',ipa:'ɪn',note:'前置詞。文脈により3格・4格をとる',core:true},
+    {id:'de22',foreign:'auf',japanese:'〜の上に・〜の上で',reading:'アウフ',ipa:'aʊ̯f',note:'前置詞。文脈により3格・4格をとる',core:true},
+    {id:'de23',foreign:'ja',japanese:'はい',reading:'ヤー',ipa:'jaː',note:'肯定の返事'},
+    {id:'de24',foreign:'nein',japanese:'いいえ',reading:'ナイン',ipa:'naɪ̯n',note:'否定の返事'},
+    {id:'de25',foreign:'hallo',japanese:'こんにちは・やあ',reading:'ハロー',ipa:'haˈloː',note:'くだけた挨拶'},
+    {id:'de26',foreign:'danke',japanese:'ありがとう',reading:'ダンケ',ipa:'ˈdaŋkə',note:'感謝の表現'},
+    {id:'de27',foreign:'bitte',japanese:'どうぞ・お願いします・どういたしまして',reading:'ビテ',ipa:'ˈbɪtə',note:'依頼にも返答にも使う'},
+    {id:'de28',foreign:'tschüss',japanese:'じゃあね・バイバイ',reading:'チュース',ipa:'tʃʏs',note:'くだけた別れの挨拶'},
+    {id:'de29',foreign:'der Mann',japanese:'男性・男の人',reading:'デーア・マン',ipa:'deːɐ̯ man',note:'男性名詞。定冠詞 der を含む'},
+    {id:'de30',foreign:'die Frau',japanese:'女性・女の人',reading:'ディー・フラウ',ipa:'diː fʁaʊ̯',note:'女性名詞。定冠詞 die を含む'},
+    {id:'de31',foreign:'das Kind',japanese:'子ども',reading:'ダス・キント',ipa:'das kɪnt',note:'中性名詞。定冠詞 das を含む'},
+    {id:'de32',foreign:'der Student',japanese:'男子学生・男性の学生',reading:'デーア・シュトゥデント',ipa:'deːɐ̯ ʃtuˈdɛnt',note:'男性名詞。女性形は die Studentin'},
+    {id:'de33',foreign:'die Studentin',japanese:'女子学生・女性の学生',reading:'ディー・シュトゥデンティン',ipa:'diː ʃtuˈdɛntɪn',note:'女性名詞'},
+    {id:'de34',foreign:'das Buch',japanese:'本',reading:'ダス・ブーフ',ipa:'das buːx',note:'中性名詞'},
+    {id:'de35',foreign:'das Haus',japanese:'家',reading:'ダス・ハウス',ipa:'das haʊ̯s',note:'中性名詞'},
+    {id:'de36',foreign:'das Wasser',japanese:'水',reading:'ダス・ヴァッサー',ipa:'das ˈvasɐ',note:'中性名詞'},
+    {id:'de37',foreign:'die Zeit',japanese:'時間',reading:'ディー・ツァイト',ipa:'diː tsaɪ̯t',note:'女性名詞'},
+    {id:'de38',foreign:'der Freund',japanese:'友人（男性）',reading:'デーア・フロイント',ipa:'deːɐ̯ fʁɔʏ̯nt',note:'男性名詞'},
+    {id:'de39',foreign:'die Freundin',japanese:'友人（女性）',reading:'ディー・フロインディン',ipa:'diː ˈfʁɔʏ̯ndɪn',note:'女性名詞'},
+    {id:'de40',foreign:'die Schule',japanese:'学校',reading:'ディー・シューレ',ipa:'diː ˈʃuːlə',note:'女性名詞'},
+    {id:'de41',foreign:'Deutsch',japanese:'ドイツ語',reading:'ドイチュ',ipa:'dɔʏ̯tʃ',note:'言語名'},
+    {id:'de42',foreign:'Japan',japanese:'日本',reading:'ヤパーン',ipa:'jaˈpaːn',note:'国名'},
+    {id:'de43',foreign:'sprechen',japanese:'話す',reading:'シュプレヒェン',ipa:'ˈʃpʁɛçn̩',note:'動詞の原形'},
+    {id:'de44',foreign:'lernen',japanese:'学ぶ',reading:'レルネン',ipa:'ˈlɛɐ̯nən',note:'動詞の原形'},
+    {id:'de45',foreign:'lesen',japanese:'読む',reading:'レーゼン',ipa:'ˈleːzn̩',note:'動詞の原形'},
+    {id:'de46',foreign:'schreiben',japanese:'書く',reading:'シュライベン',ipa:'ˈʃʁaɪ̯bn̩',note:'動詞の原形'},
+    {id:'de47',foreign:'wohnen',japanese:'住む',reading:'ヴォーネン',ipa:'ˈvoːnən',note:'動詞の原形'},
+    {id:'de48',foreign:'gehen',japanese:'行く',reading:'ゲーエン',ipa:'ˈɡeːən',note:'動詞の原形'},
+    {id:'de49',foreign:'gut',japanese:'良い・上手に',reading:'グート',ipa:'ɡuːt',note:'形容詞・副詞'},
+    {id:'de50',foreign:'schlecht',japanese:'悪い',reading:'シュレヒト',ipa:'ʃlɛçt',note:'形容詞'},
+    {id:'de51',foreign:'sehr',japanese:'とても',reading:'ゼーア',ipa:'zeːɐ̯',note:'程度を表す副詞'},
+    {id:'de52',foreign:'viel',japanese:'たくさんの・多く',reading:'フィール',ipa:'fiːl',note:'数量を表す語'},
+    {id:'de53',foreign:'nach Hause',japanese:'家へ',reading:'ナーハ・ハウゼ',ipa:'naːx ˈhaʊ̯zə',note:'「家へ帰る」などで使う表現'}
+  ];
+
+
+  const SEED_ZH = [
+    {id:'zh01',foreign:'我',japanese:'私',reading:'wǒ',ipa:'wɔ˨˩˦',note:'一人称代名詞',core:true},
+    {id:'zh02',foreign:'你',japanese:'あなた・君',reading:'nǐ',ipa:'ni˨˩˦',note:'二人称代名詞',core:true},
+    {id:'zh03',foreign:'他',japanese:'彼',reading:'tā',ipa:'tʰa˥',note:'三人称・男性',core:true},
+    {id:'zh04',foreign:'她',japanese:'彼女',reading:'tā',ipa:'tʰa˥',note:'三人称・女性',core:true},
+    {id:'zh05',foreign:'我们',japanese:'私たち',reading:'wǒmen',ipa:'wɔ˨˩˦ mən',note:'一人称複数',core:true},
+    {id:'zh06',foreign:'你们',japanese:'あなたたち',reading:'nǐmen',ipa:'ni˨˩˦ mən',note:'二人称複数',core:true},
+    {id:'zh07',foreign:'是',japanese:'〜である',reading:'shì',ipa:'ʂɻ̩˥˩',note:'判断を表す動詞',core:true},
+    {id:'zh08',foreign:'不',japanese:'〜ない',reading:'bù',ipa:'pu˥˩',note:'否定を表す副詞',core:true},
+    {id:'zh09',foreign:'有',japanese:'ある・持っている',reading:'yǒu',ipa:'joʊ˨˩˦',note:'存在・所有を表す',core:true},
+    {id:'zh10',foreign:'在',japanese:'〜にいる・〜にある',reading:'zài',ipa:'tsaɪ˥˩',note:'存在する場所を表す',core:true},
+    {id:'zh11',foreign:'好',japanese:'良い',reading:'hǎo',ipa:'xɑʊ˨˩˦',note:'形容詞',core:true},
+    {id:'zh12',foreign:'很',japanese:'とても',reading:'hěn',ipa:'xən˨˩˦',note:'程度を表す副詞',core:true},
+    {id:'zh13',foreign:'吗',japanese:'〜ですか（疑問を表す語気助詞）',reading:'ma',ipa:'ma',note:'文末に置く疑問の助詞',core:true},
+    {id:'zh14',foreign:'什么',japanese:'何',reading:'shénme',ipa:'ʂən˧˥ mə',note:'疑問詞',core:true},
+    {id:'zh15',foreign:'谁',japanese:'誰',reading:'shéi',ipa:'ʂeɪ˧˥',note:'疑問詞',core:true},
+    {id:'zh16',foreign:'这',japanese:'これ・この',reading:'zhè',ipa:'ʈʂɤ˥˩',note:'近くのものを指す',core:true},
+    {id:'zh17',foreign:'那',japanese:'あれ・あの',reading:'nà',ipa:'na˥˩',note:'離れたものを指す',core:true},
+    {id:'zh18',foreign:'人',japanese:'人',reading:'rén',ipa:'ʐən˧˥',note:'名詞',core:true},
+    {id:'zh19',foreign:'学生',japanese:'学生',reading:'xuésheng',ipa:'ɕɥe˧˥ ʂəŋ',note:'名詞',core:true},
+    {id:'zh20',foreign:'老师',japanese:'先生',reading:'lǎoshī',ipa:'lɑʊ˨˩˦ ʂɻ̩˥',note:'名詞',core:true},
+    {id:'zh21',foreign:'学校',japanese:'学校',reading:'xuéxiào',ipa:'ɕɥe˧˥ ɕjɑʊ˥˩',note:'名詞'},
+    {id:'zh22',foreign:'学习',japanese:'学ぶ・勉強する',reading:'xuéxí',ipa:'ɕɥe˧˥ ɕi˧˥',note:'動詞'},
+    {id:'zh23',foreign:'说',japanese:'話す',reading:'shuō',ipa:'ʂwɔ˥',note:'動詞'},
+    {id:'zh24',foreign:'读',japanese:'読む',reading:'dú',ipa:'tu˧˥',note:'動詞'},
+    {id:'zh25',foreign:'写',japanese:'書く',reading:'xiě',ipa:'ɕjɛ˨˩˦',note:'動詞'},
+    {id:'zh26',foreign:'水',japanese:'水',reading:'shuǐ',ipa:'ʂweɪ˨˩˦',note:'名詞'},
+    {id:'zh27',foreign:'家',japanese:'家',reading:'jiā',ipa:'tɕja˥',note:'名詞'},
+    {id:'zh28',foreign:'书',japanese:'本',reading:'shū',ipa:'ʂu˥',note:'名詞'},
+    {id:'zh29',foreign:'谢谢',japanese:'ありがとう',reading:'xièxie',ipa:'ɕjɛ˥˩ ɕjɛ',note:'感謝の表現'},
+    {id:'zh30',foreign:'再见',japanese:'さようなら',reading:'zàijiàn',ipa:'tsaɪ˥˩ tɕjɛn˥˩',note:'別れの挨拶'}
+  ];
+  const SEED_KO = [
+    {id:'ko01',foreign:'저',japanese:'私（丁寧）',reading:'チョ',ipa:'tɕʌ',note:'一人称代名詞・丁寧',core:true},
+    {id:'ko02',foreign:'나',japanese:'私（くだけた表現）',reading:'ナ',ipa:'na',note:'一人称代名詞',core:true},
+    {id:'ko03',foreign:'너',japanese:'君',reading:'ノ',ipa:'nʌ',note:'親しい相手への二人称',core:true},
+    {id:'ko04',foreign:'우리',japanese:'私たち・私たちの',reading:'ウリ',ipa:'uɾi',note:'一人称複数',core:true},
+    {id:'ko05',foreign:'이것',japanese:'これ',reading:'イゴッ',ipa:'iɡʌt̚',note:'指示代名詞',core:true},
+    {id:'ko06',foreign:'그것',japanese:'それ',reading:'クゴッ',ipa:'kɯɡʌt̚',note:'指示代名詞',core:true},
+    {id:'ko07',foreign:'저것',japanese:'あれ',reading:'チョゴッ',ipa:'tɕʌɡʌt̚',note:'指示代名詞',core:true},
+    {id:'ko08',foreign:'네',japanese:'はい',reading:'ネ',ipa:'ne',note:'肯定の返事',core:true},
+    {id:'ko09',foreign:'아니요',japanese:'いいえ',reading:'アニヨ',ipa:'anijo',note:'否定の返事',core:true},
+    {id:'ko10',foreign:'안녕하세요',japanese:'こんにちは',reading:'アンニョンハセヨ',ipa:'an.njʌŋ.ha.se.jo',note:'丁寧な挨拶',core:true},
+    {id:'ko11',foreign:'안녕',japanese:'やあ・バイバイ（くだけた表現）',reading:'アンニョン',ipa:'an.njʌŋ',note:'親しい相手への挨拶',core:true},
+    {id:'ko12',foreign:'감사합니다',japanese:'ありがとうございます',reading:'カムサハムニダ',ipa:'kam.sa.ham.ni.da',note:'丁寧な感謝の表現',core:true},
+    {id:'ko13',foreign:'사람',japanese:'人',reading:'サラム',ipa:'sa.ɾam',note:'名詞',core:true},
+    {id:'ko14',foreign:'학생',japanese:'学生',reading:'ハクセン',ipa:'hak̚.sɛŋ',note:'名詞',core:true},
+    {id:'ko15',foreign:'선생님',japanese:'先生',reading:'ソンセンニム',ipa:'sʌn.sɛŋ.nim',note:'名詞',core:true},
+    {id:'ko16',foreign:'일본',japanese:'日本',reading:'イルボン',ipa:'il.bon',note:'国名',core:true},
+    {id:'ko17',foreign:'한국',japanese:'韓国',reading:'ハングク',ipa:'han.ɡuk̚',note:'国名',core:true},
+    {id:'ko18',foreign:'한국어',japanese:'韓国語',reading:'ハングゴ',ipa:'han.ɡʌ',note:'言語名',core:true},
+    {id:'ko19',foreign:'일본어',japanese:'日本語',reading:'イルボノ',ipa:'il.bo.nʌ',note:'言語名',core:true},
+    {id:'ko20',foreign:'집',japanese:'家',reading:'チプ',ipa:'tɕip̚',note:'名詞',core:true},
+    {id:'ko21',foreign:'책',japanese:'本',reading:'チェク',ipa:'tɕʰɛk̚',note:'名詞'},
+    {id:'ko22',foreign:'물',japanese:'水',reading:'ムル',ipa:'mul',note:'名詞'},
+    {id:'ko23',foreign:'학교',japanese:'学校',reading:'ハッキョ',ipa:'hak̚.k͈jo',note:'名詞'},
+    {id:'ko24',foreign:'친구',japanese:'友達',reading:'チング',ipa:'tɕʰin.ɡu',note:'名詞'},
+    {id:'ko25',foreign:'가족',japanese:'家族',reading:'カジョク',ipa:'ka.dʑok̚',note:'名詞'},
+    {id:'ko26',foreign:'먹다',japanese:'食べる',reading:'モクタ',ipa:'mʌk̚.t͈a',note:'動詞の辞書形'},
+    {id:'ko27',foreign:'마시다',japanese:'飲む',reading:'マシダ',ipa:'ma.ɕi.da',note:'動詞の辞書形'},
+    {id:'ko28',foreign:'가다',japanese:'行く',reading:'カダ',ipa:'ka.da',note:'動詞の辞書形'},
+    {id:'ko29',foreign:'오다',japanese:'来る',reading:'オダ',ipa:'o.da',note:'動詞の辞書形'},
+    {id:'ko30',foreign:'좋다',japanese:'良い',reading:'チョタ',ipa:'tɕo.tʰa',note:'形容詞の辞書形'}
+  ];
+  const SEEDS = {ru:SEED_RU,de:SEED_DE,zh:SEED_ZH,ko:SEED_KO};
+  const DEFAULT_SETTINGS = {roundSize:10,direction:'mix',newLimit:1,onceCorrect:false,focusMode:'all'};
+  const freshWord = (w,lang) => ({...w,lang:lang||w.lang||'ru',seen:0,correct:0,misses:0,streakCorrect:0,mastered:false,lastSeen:0,nextDue:0,createdAt:now()});
+  function defaultProfile(code){return {language:LANG[code].name,languageCode:code,words:SEEDS[code].map(w=>freshWord(w,code)),xp:0,streak:0,lastStudyDate:'',rounds:0,hasStarted:false,todayDate:todayKey(),todayQuestions:0,settings:{...DEFAULT_SETTINGS}};}
+  function normalizeProfile(data,code){
+    const base=defaultProfile(code),rawWords=Array.isArray(data?.words)?data.words:base.words;
+    const seedById=new Map(SEEDS[code].map(w=>[w.id,w]));
+    const words=rawWords.map((w,i)=>{const seed=seedById.get(w.id)||{};return {...seed,...w,id:w.id||`import-${code}-${i}-${now()}`,lang:code,ipa:w.ipa||seed.ipa||'',reading:w.reading||seed.reading||'',seen:Number(w.seen)||0,correct:Number(w.correct)||0,misses:Number(w.misses)||0,streakCorrect:Number(w.streakCorrect)||0,mastered:!!w.mastered,lastSeen:Number(w.lastSeen)||0,nextDue:Number(w.nextDue)||0};});
+    const ids=new Set(words.map(w=>w.id));SEEDS[code].forEach(w=>{if(!ids.has(w.id))words.push(freshWord(w,code));});
+    return {language:LANG[code].name,languageCode:code,words,xp:Number(data?.xp)||0,streak:Number(data?.streak)||0,lastStudyDate:data?.lastStudyDate||'',rounds:Number(data?.rounds)||0,hasStarted:!!data?.hasStarted,todayDate:data?.todayDate||todayKey(),todayQuestions:data?.todayDate===todayKey()?(Number(data?.todayQuestions)||0):0,settings:{...DEFAULT_SETTINGS,...(data?.settings||{})}};
+  }
+  function loadProfile(code){try{let raw=localStorage.getItem(PROFILE_KEYS[code]);if(!raw&&code==='ru')raw=localStorage.getItem(LEGACY_RU_KEY);return normalizeProfile(raw?JSON.parse(raw):null,code);}catch(e){return defaultProfile(code);}}
+  let profiles={ru:loadProfile('ru'),de:loadProfile('de'),zh:loadProfile('zh'),ko:loadProfile('ko')};
+  function defaultMixMeta(mode){return {language:MODE_INFO[mode].title,languageCode:mode,xp:0,streak:0,lastStudyDate:'',rounds:0,hasStarted:false,todayDate:todayKey(),todayQuestions:0,settings:{...DEFAULT_SETTINGS}};}
+  function loadMixMeta(mode){try{let raw=localStorage.getItem(MIX_KEYS[mode]);if(!raw&&mode==='rdmix')raw=localStorage.getItem(LEGACY_MIX_KEY);const o=raw?JSON.parse(raw):{};return {...defaultMixMeta(mode),...o,language:MODE_INFO[mode].title,languageCode:mode,settings:{...DEFAULT_SETTINGS,...(o?.settings||{})}};}catch(e){return defaultMixMeta(mode);}}
+  let mixMeta={rdmix:loadMixMeta('rdmix'),ckmix:loadMixMeta('ckmix')};
+  let activeMode=null,state=null,session=null,toastTimer=null,bulkPending=[];
+  function isMixMode(mode=activeMode){return mode==='rdmix'||mode==='ckmix';}
+  function modeCodes(mode=activeMode){return MODE_INFO[mode]?.codes||[];}
+  function serializeMeta(s){const {words,...meta}=s;return meta;}
+  function save(){
+    try{
+      if(isMixMode()){
+        mixMeta[activeMode]=serializeMeta(state);
+        localStorage.setItem(MIX_KEYS[activeMode],JSON.stringify(mixMeta[activeMode]));
+      } else if(LANG[activeMode]) profiles[activeMode]=state;
+      Object.keys(PROFILE_KEYS).forEach(code=>localStorage.setItem(PROFILE_KEYS[code],JSON.stringify(profiles[code])));
+    }catch(e){showToast('保存できませんでした。空き容量を確認してね');}
+  }
+  function showToast(msg){const el=$('toast');el.textContent=msg;el.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove('show'),2300);}
+  function shuffle(arr){const a=[...arr];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+  function level(){return Math.floor(state.xp/100)+1;}
+  function updateStreak(){const today=todayKey();if(state.lastStudyDate!==today){if(state.lastStudyDate&&dayDiff(state.lastStudyDate,today)===1)state.streak+=1;else if(!state.lastStudyDate||dayDiff(state.lastStudyDate,today)>1)state.streak=1;state.lastStudyDate=today;}}
+  function langName(code){return LANG[code]?.name||'外国語';}
+  function homeProgressHTML(words){
+    const total=words.length||0;
+    const mastered=words.filter(w=>w.mastered).length;
+    const correct=words.filter(w=>w.correct>0).length;
+    const missed=words.filter(w=>w.misses>=3).length;
+    const pct=n=>total?Math.round(n/total*100):0;
+    const mp=pct(mastered),cp=pct(correct),xp=pct(missed);
+    return `<div class="home-progress-main"><div class="home-progress-head"><span class="home-progress-label">完全習得</span><b class="home-progress-value">${mp}%</b></div><div class="home-progress-track"><div class="home-progress-fill" style="width:${mp}%"></div></div></div>`+
+      `<div class="home-progress-split"><div><div class="home-mini-head"><span>一度以上正解</span><b>${cp}%</b></div><div class="home-mini-track"><div class="home-mini-fill correct" style="width:${cp}%"></div></div></div>`+
+      `<div><div class="home-mini-head"><span>3回以上ミス</span><b>${xp}%</b></div><div class="home-mini-track"><div class="home-mini-fill missed" style="width:${xp}%"></div></div></div></div>`+
+      `<div class="home-progress-counts">${mastered}/${total}語を完全習得 · 正解経験 ${correct}語 · 要復習 ${missed}語</div>`;
+  }
+  function refreshHome(){
+    const configs=[['ru','homeRuMeta','homeRuProgress'],['de','homeDeMeta','homeDeProgress'],['zh','homeZhMeta','homeZhProgress'],['ko','homeKoMeta','homeKoProgress']];
+    configs.forEach(([code,metaId,progressId])=>{
+      const words=profiles[code].words,mastered=words.filter(w=>w.mastered).length;
+      $(metaId).textContent=`${words.length}語 · 完全習得 ${mastered}語`;
+      $(progressId).innerHTML=homeProgressHTML(words);
+    });
+    const rdWords=profiles.ru.words.concat(profiles.de.words),ckWords=profiles.zh.words.concat(profiles.ko.words);
+    $('homeRDMixMeta').textContent=`合計 ${rdWords.length}語 · XP ${mixMeta.rdmix.xp||0}`;
+    $('homeCKMixMeta').textContent=`合計 ${ckWords.length}語 · XP ${mixMeta.ckmix.xp||0}`;
+    $('homeRDMixProgress').innerHTML=homeProgressHTML(rdWords);
+    $('homeCKMixProgress').innerHTML=homeProgressHTML(ckWords);
+  }
+    function setControls(){
+    $('roundSize').value=String(state.settings.roundSize||10);$('direction').value=state.settings.direction||'mix';$('newLimit').value=String(state.settings.newLimit??1);$('focusMode').value=state.settings.focusMode||'all';
+    $('onceCorrectToggle').classList.toggle('on',!!state.settings.onceCorrect);$('onceCorrectToggle').setAttribute('aria-checked',String(!!state.settings.onceCorrect));
+    const codes=modeCodes();$('targetLanguage').innerHTML=codes.map(c=>`<option value="${c}">${LANG[c].name}</option>`).join('');
+    $('targetLanguage').value=codes[0]||'ru';$('targetLanguageRow').classList.toggle('hidden',!isMixMode());
+    $('wordSearch').value='';$('wordFilter').value='all';$('bulkInput').value='';$('bulkPreview').classList.remove('show');
+  }
+  function launchMode(mode){
+    if(!MODE_INFO[mode])return;
+    activeMode=mode;session=null;
+    if(isMixMode(mode))state={...mixMeta[mode],language:MODE_INFO[mode].title,languageCode:mode,words:modeCodes(mode).flatMap(c=>profiles[c].words)};
+    else state=profiles[mode];
+    const info=MODE_INFO[mode];document.body.dataset.theme=info.theme;$('appRoot').dataset.theme=info.theme;const browserThemes={ru:'#f6f5ff',de:'#f7f4ed',rdmix:'#f5f3ee',zh:'#fff7f0',ko:'#f2f6fb',ckmix:'#f5f7f6'};document.querySelector('meta[name="theme-color"]').content=browserThemes[mode]||'#f6f5ff';
+    $('homeScreen').classList.add('hidden');$('appRoot').classList.remove('hidden');
+    document.querySelector('.brand-mark').textContent=info.symbol;
+    document.querySelector('.brand-name').textContent=info.brand;
+    document.querySelector('header h1').textContent=info.title;
+    document.querySelector('.hero-kicker').textContent=info.kicker;
+    $('smartNote').textContent=isMixMode(mode)?`${modeCodes(mode).map(langName).join('と')}の単語をミックス。出題済み優先と新出上限はグループ全体に適用し、習得記録は各言語に保存されるよ。`:'出題済みの単語を優先して復習。新しい単語は設定した上限まで。3ラウンドに1回ほど完全習得した単語も確認し、間違えたら復習に戻すよ。';
+    setControls();showTab('study');renderStats();renderWordList();renderMastered();refreshHome();
+    window.scrollTo({top:0,behavior:'smooth'});
+  }
+  document.querySelectorAll('.mode-card').forEach(b=>b.addEventListener('click',()=>launchMode(b.dataset.mode)));
+  function goHome(){if(session&&$('questionWrap').classList.contains('show')){if(!confirm('ホームに戻る？ ここまでの学習記録は保存されているよ。'))return;}session=null;$('questionWrap').classList.remove('show');$('completionPanel').classList.remove('show');$('setupPanel').classList.remove('hidden');$('appRoot').classList.add('hidden');$('homeScreen').classList.remove('hidden');document.body.removeAttribute('data-theme');refreshHome();window.scrollTo({top:0,behavior:'smooth'});}
+  $('homeButton').addEventListener('click',goHome);
+  function renderStats(){
+    const mastered=state.words.filter(w=>w.mastered).length,known=state.words.filter(w=>w.correct>0).length,seen=state.words.filter(w=>w.seen>0).length,today=state.todayDate===todayKey()?(state.todayQuestions||0):0;
+    $('headerXp').textContent=state.xp;$('headerStreak').textContent=state.streak;$('heroLevel').textContent=`Lv. ${level()}`;
+    const progress=state.xp%100,remaining=100-progress;$('levelRemaining').textContent=`次のLv.${level()+1}まであと${remaining} XP`;$('xpProgress').style.width=`${progress}%`;
+    $('statMastered').innerHTML=`${mastered}<small>語</small>`;$('statKnown').innerHTML=`${known}<small>語</small>`;$('statSeen').innerHTML=`${seen}<small>語</small>`;$('statToday').innerHTML=`${today}<small>問</small>`;
+    $('masterBigCount').textContent=`${mastered}語`;$('wordCountTag').textContent=`${state.words.length} WORDS`;
+    if(isMixMode())$('smartNote').textContent=`${modeCodes().map(langName).join('と')}から混ぜて出題。出題済み優先と新出上限はグループ全体に適用。3ラウンドに1回ほど完全習得語も再チェックし、単語の習得記録は各言語に保持するよ。`;
+    else $('smartNote').textContent=state.words.every(w=>w.seen===0)?'最初は、学習したことのある基礎語を中心に出題。次のラウンドからは、出題済みの単語を優先し、新しい単語は少しずつ混ぜるよ。':'出題済みの単語を優先して復習。新しい単語は設定した上限まで。3ラウンドに1回ほど完全習得した単語も確認し、間違えたら復習に戻すよ。';
+  }
+  function showTab(tab){document.querySelectorAll('.nav-btn').forEach(b=>b.classList.toggle('active',b.dataset.tab===tab));document.querySelectorAll('.section').forEach(s=>s.classList.remove('active'));$(`${tab}Section`).classList.add('active');if(tab==='words')renderWordList();if(tab==='mastered')renderMastered();window.scrollTo({top:0,behavior:'smooth'});}
+  document.querySelectorAll('.nav-btn').forEach(b=>b.addEventListener('click',()=>showTab(b.dataset.tab)));
+  function syncSettings(){state.settings.roundSize=Number($('roundSize').value)||10;state.settings.direction=$('direction').value;state.settings.newLimit=Number($('newLimit').value);state.settings.onceCorrect=$('onceCorrectToggle').classList.contains('on');state.settings.focusMode=$('focusMode').value||'all';save();}
+  ['roundSize','direction','newLimit','focusMode'].forEach(id=>$(id).addEventListener('change',syncSettings));
+  $('onceCorrectToggle').addEventListener('click',()=>{$('onceCorrectToggle').classList.toggle('on');$('onceCorrectToggle').setAttribute('aria-checked',String($('onceCorrectToggle').classList.contains('on')));syncSettings();});
+  function chooseQuestions(){
+    const n=state.settings.roundSize,focus=state.settings.focusMode||'all';
+    let pool=focus==='mastered'?state.words.filter(w=>w.mastered):focus==='missed3'?state.words.filter(w=>w.misses>=3):state.words.filter(w=>!w.mastered);
+    if(state.settings.onceCorrect)pool=pool.filter(w=>w.correct>0);
+    if(!pool.length&&focus==='all'&&!state.settings.onceCorrect){
+      const masteredOnly=state.words.filter(w=>w.mastered);
+      if(masteredOnly.length)return shuffle(masteredOnly.sort((a,b)=>(a.lastSeen||0)-(b.lastSeen||0))).slice(0,n).map(makeQuestion);
+      return [];
+    }
+    if(!pool.length)return [];
+    const allUnseen=state.words.every(w=>w.seen===0);
+    if(focus==='all'&&allUnseen&&!state.settings.onceCorrect){
+      let starter=pool.filter(w=>w.core);if(starter.length<n)starter=starter.concat(pool.filter(w=>!w.core));
+      return shuffle(starter).slice(0,n).map(makeQuestion);
+    }
+    let repeats=pool.filter(w=>w.seen>0);
+    repeats.sort((a,b)=>{
+      if(focus==='missed3'&&b.misses!==a.misses)return b.misses-a.misses;
+      if(focus==='mastered')return (a.lastSeen||0)-(b.lastSeen||0);
+      const ad=a.nextDue<=now()?0:1,bd=b.nextDue<=now()?0:1;if(ad!==bd)return ad-bd;
+      const am=a.misses-a.correct*.35,bm=b.misses-b.correct*.35;if(bm!==am)return bm-am;
+      return (a.lastSeen||0)-(b.lastSeen||0);
+    });
+    const allowNew=focus==='all'&&!state.settings.onceCorrect;
+    const fresh=allowNew?shuffle(pool.filter(w=>w.seen===0)):[];
+    const newCap=allowNew?state.settings.newLimit:0,newTake=Math.min(newCap,n,fresh.length),repeatTake=Math.min(repeats.length,n-newTake);
+    let selected=repeats.slice(0,repeatTake).concat(fresh.slice(0,newTake));
+    // Every third normal round, add one occasional retention check from the fully-mastered collection.
+    if(focus==='all'&&(state.rounds+1)%3===0){
+      const selectedKeys=new Set(selected.map(w=>`${w.lang}:${w.id}`));
+      const masteredPool=shuffle(state.words.filter(w=>w.mastered&&!selectedKeys.has(`${w.lang}:${w.id}`)));
+      if(masteredPool.length){if(selected.length>=n)selected=selected.slice(0,Math.max(0,n-1));selected.push(masteredPool[0]);}
+    }
+    return shuffle(selected).map(makeQuestion);
+  }
+    function makeQuestion(w){let dir=state.settings.direction;if(dir==='mix')dir=Math.random()<.5?'ja-foreign':'foreign-ja';return {id:w.id,lang:w.lang||activeMode,dir};}
+  function startRound(){syncSettings();const qs=chooseQuestions();if(!qs.length){const f=state.settings.focusMode||'all';showToast(f==='missed3'?'3回以上ミスした単語はまだないよ。順調！':f==='mastered'?'完全習得した単語はまだないよ。通常モードで覚えていこう！':state.settings.onceCorrect?'まだ正解した単語がないよ。通常モードで始めてみてね。':'出題できる単語がないよ。単語リストを確認してね。');return;}session={questions:qs,index:0,correct:0,missed:0,xpEarned:0};$('setupPanel').classList.add('hidden');$('completionPanel').classList.remove('show');$('questionWrap').classList.add('show');showCurrentQuestion();if(qs.length<state.settings.roundSize)showToast(`${qs.length}問でスタート！ 今の条件で出せる単語を集めたよ`);}
+  function getWord(id,lang){if(lang&&profiles[lang])return profiles[lang].words.find(w=>w.id===id);return state.words.find(w=>w.id===id);}
+  function showCurrentQuestion(){
+    const q=session.questions[session.index],w=getWord(q.id,q.lang);if(!w)return;
+    w.seen+=1;w.lastSeen=now();if(state.todayDate!==todayKey()){state.todayDate=todayKey();state.todayQuestions=0;}state.todayQuestions=(state.todayQuestions||0)+1;save();renderStats();
+    $('roundProgress').textContent=`${session.index+1} / ${session.questions.length}`;$('roundBar').style.width=`${(session.index/session.questions.length)*100}%`;
+    const subject=langName(w.lang);$('directionLabel').textContent=q.dir==='ja-foreign'?`日本語 → ${subject}`:`${subject} → 日本語`;
+    $('questionWord').textContent=q.dir==='ja-foreign'?w.japanese:w.foreign;$('questionHint').textContent=q.dir==='ja-foreign'?`${subject}で言ってみよう`:'意味を思い出してみよう';
+    $('exposureCount').textContent=`この単語帳での出題 ${w.seen}回目`;$('answerMain').textContent=q.dir==='ja-foreign'?w.foreign:w.japanese;
+    $('answerReading').textContent=w.reading?`${LANG[w.lang]?.readingLabel||'読み'}：${w.reading}`:'';$('answerIPA').textContent=w.ipa?`IPA：[${ipaText(w.ipa)}]`:'';$('answerIPA').classList.toggle('hidden',!w.ipa);$('answerNote').textContent=w.note||'';
+    const card=$('questionCard');card.classList.remove('enter');void card.offsetWidth;card.classList.add('enter');$('revealArea').classList.remove('hidden');$('answerBox').classList.remove('show');$('gradeRow').classList.remove('show');$('studyHelp').textContent='答えを確認して、自分の感覚で選ぼう。間違えてもペナルティはないよ。';
+  }
+  $('startBtn').addEventListener('click',startRound);
+  $('revealBtn').addEventListener('click',()=>{$('revealArea').classList.add('hidden');$('answerBox').classList.add('show');$('gradeRow').classList.add('show');$('studyHelp').textContent='「覚えた！」は正解できたとき。「まだ不安」は次の復習候補になるよ。';});
+  function grade(isKnown){const q=session.questions[session.index],w=getWord(q.id,q.lang);if(!w)return;const wasMastered=!!w.mastered;if(isKnown){w.correct+=1;w.streakCorrect+=1;session.correct+=1;session.xpEarned+=12;state.xp+=12;w.nextDue=now()+(w.correct===1?10*60*1000:w.correct===2?24*60*60*1000:3*24*60*60*1000);if(w.streakCorrect>=3&&!w.mastered){w.mastered=true;showToast(`「${w.foreign}」が完全習得リストに！ ★`);}}else{w.misses+=1;w.streakCorrect=0;w.nextDue=now();if(wasMastered){w.mastered=false;showToast(`「${w.foreign}」は完全習得から復習に戻ったよ`);}else if(w.misses===3){showToast(`「${w.foreign}」は3回ミス。苦手単語モードに追加！`);}session.missed+=1;session.xpEarned+=3;state.xp+=3;}updateStreak();save();renderStats();refreshHome();renderWordList();renderMastered();session.index+=1;if(session.index>=session.questions.length)finishRound();else showCurrentQuestion();}
+  $('knowBtn').addEventListener('click',()=>grade(true));$('againBtn').addEventListener('click',()=>grade(false));
+  function finishRound(){state.rounds+=1;save();$('questionWrap').classList.remove('show');$('completionPanel').classList.add('show');$('roundBar').style.width='100%';$('completeScore').textContent=`+${session.xpEarned} XP`;const ratio=session.questions.length?session.correct/session.questions.length:0;$('completeTitle').textContent=ratio>=.8?'いい感じ！ ラウンドクリア！':ratio>=.5?'着実に前進中！':'ここまでできた！';$('completeMessage').textContent=`${session.questions.length}問完了。正解 ${session.correct}問・復習 ${session.missed}問。次も今日の続きから始められるよ。`;renderStats();refreshHome();if(ratio>=.7)launchConfetti();}
+  $('againRoundBtn').addEventListener('click',()=>{$('completionPanel').classList.remove('show');$('setupPanel').classList.remove('hidden');startRound();});$('backSetupBtn').addEventListener('click',()=>{$('completionPanel').classList.remove('show');$('setupPanel').classList.remove('hidden');});
+  $('quitRound').addEventListener('click',()=>{if(!confirm('このラウンドを終了する？ ここまでの出題記録は保存されるよ。'))return;session=null;$('questionWrap').classList.remove('show');$('setupPanel').classList.remove('hidden');});
+  function escapeHTML(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+  function ipaText(s){return String(s||'').trim().replace(/^[\[/]+|[\]/]+$/g,'').trim();}
+  function ipaHTML(s){const v=ipaText(s);return v?`<div class="word-ipa">IPA [${escapeHTML(v)}]</div>`:'';}
+  function langBadge(w){return isMixMode()?`<span class="language-mini">${langName(w.lang)}</span>`:'';}
+  function wordTags(w){let tags=`<span class="mini-tag">出題 ${w.seen}回</span><span class="mini-tag">正解 ${w.correct}回</span>`;if(w.mastered)tags+=`<span class="mini-tag master">★ 完全習得</span>`;else if(w.seen===0)tags+=`<span class="mini-tag">未出題</span>`;else if(w.misses>w.correct)tags+=`<span class="mini-tag retry">復習候補</span>`;return tags;}
+  function renderWordList(){
+    const q=$('wordSearch').value.trim().toLowerCase(),f=$('wordFilter').value;let arr=state.words.filter(w=>`${w.foreign} ${w.japanese} ${w.reading||''} ${w.ipa||''} ${w.note||''} ${langName(w.lang)}`.toLowerCase().includes(q));
+    arr=arr.filter(w=>f==='all'||(f==='unseen'&&w.seen===0)||(f==='seen'&&w.seen>0)||(f==='correct'&&w.correct>0)||(f==='review'&&!w.mastered&&w.misses>w.correct)||(f==='mastered'&&w.mastered));
+    arr.sort((a,b)=>Number(b.mastered)-Number(a.mastered)||Number(b.seen>0)-Number(a.seen>0)||a.foreign.localeCompare(b.foreign));
+    $('wordList').innerHTML=arr.length?arr.map(w=>`<div class="word-row"><div>${langBadge(w)}<div class="word-foreign">${escapeHTML(w.foreign)}</div><div class="word-reading">${escapeHTML(w.reading||'読み未登録')}</div>${ipaHTML(w.ipa)}</div><div class="word-ja">${escapeHTML(w.japanese)}</div><div class="word-meta">${wordTags(w)}<span class="word-actions">${w.mastered?`<button class="icon-btn" data-unmaster="${escapeHTML(w.id)}" data-lang="${w.lang}">解除</button>`:`<button class="icon-btn" data-master="${escapeHTML(w.id)}" data-lang="${w.lang}">習得</button>`}${w.custom?`<button class="icon-btn" data-delete="${escapeHTML(w.id)}" data-lang="${w.lang}">削除</button>`:''}</span></div></div>`).join(''):`<div class="empty">該当する単語がないよ。検索や絞り込みを変えてみてね。</div>`;
+  }
+  $('wordSearch').addEventListener('input',renderWordList);$('wordFilter').addEventListener('change',renderWordList);
+  function renderMastered(){const arr=state.words.filter(w=>w.mastered);$('masteredList').innerHTML=arr.length?arr.map(w=>`<div class="word-row"><div>${langBadge(w)}<div class="word-foreign">${escapeHTML(w.foreign)}</div><div class="word-reading">${escapeHTML(w.reading||'')}</div>${ipaHTML(w.ipa)}</div><div class="word-ja">${escapeHTML(w.japanese)}</div><div class="word-meta"><span class="mini-tag master">★ 習得</span><span class="mini-tag">出題 ${w.seen}回</span><button class="icon-btn" data-unmaster="${escapeHTML(w.id)}" data-lang="${w.lang}">復習に戻す</button></div></div>`).join(''):`<div class="empty">ここは、これから増えていく「覚えた！」のコレクション。<br>同じ単語で3回「覚えた！」を選ぶと自動で追加されるよ。</div>`;}
+  function setMaster(id,value,lang){const w=getWord(id,lang);if(!w)return;w.mastered=value;if(value){w.correct=Math.max(w.correct,3);w.streakCorrect=Math.max(w.streakCorrect,3);}else{w.streakCorrect=0;w.nextDue=0;}save();renderStats();renderWordList();renderMastered();refreshHome();showToast(value?'完全習得リストに追加したよ！':'復習リストに戻したよ');}
+  $('wordList').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const lang=b.dataset.lang||activeMode;if(b.dataset.master)setMaster(b.dataset.master,true,lang);if(b.dataset.unmaster)setMaster(b.dataset.unmaster,false,lang);if(b.dataset.delete){const w=getWord(b.dataset.delete,lang);if(w&&confirm(`「${w.foreign}」を削除する？`)){profiles[lang].words=profiles[lang].words.filter(x=>x.id!==w.id);if(isMixMode())state.words=state.words.filter(x=>!(x.id===w.id&&x.lang===lang));else state.words=profiles[lang].words;save();renderStats();renderWordList();refreshHome();}}});
+  $('masteredList').addEventListener('click',e=>{const b=e.target.closest('[data-unmaster]');if(b)setMaster(b.dataset.unmaster,false,b.dataset.lang||activeMode);});
+  function targetCode(){return isMixMode()?$('targetLanguage').value:activeMode;}
+  $('targetLanguage').addEventListener('change',()=>{renderBulkPreview();});
+  function appendWord(code,w){w.lang=code;profiles[code].words.push(w);if(isMixMode())state.words.push(w);else if(activeMode===code)state.words=profiles[code].words;}
+  $('addWordBtn').addEventListener('click',()=>{const code=targetCode(),foreign=$('newForeign').value.trim(),japanese=$('newJapanese').value.trim(),reading=$('newReading').value.trim(),ipa=ipaText($('newIPA').value);if(!foreign||!japanese){showToast('外国語と日本語の両方を入力してね');return;}if(profiles[code].words.some(w=>w.foreign.toLowerCase()===foreign.toLowerCase())){showToast('その言語には同じ単語が登録されているよ');return;}appendWord(code,freshWord({id:`custom-${code}-${Date.now()}-${Math.random().toString(16).slice(2,6)}`,foreign,japanese,reading,ipa,note:'自分で追加した単語',custom:true,core:false},code));['newForeign','newJapanese','newReading','newIPA'].forEach(id=>$(id).value='');save();renderStats();renderWordList();refreshHome();showToast(`${langName(code)}に単語を追加したよ！`);});
+  const TEMPLATES={
+    ru:['Я́блоко\tりんご\tヤーブラカ\t[ˈjabɫəkə]','дом\t家\tドーム\t[dom]','кни́га\t本\tクニーガ\t[ˈknʲiɡə]'].join('\n'),
+    de:['das Buch\t本\tダス・ブーフ\t[das buːx]','ich\t私\tイヒ\t[ɪç]','die Zeit\t時間\tディー・ツァイト\t[diː tsaɪ̯t]'].join('\n'),
+    zh:['苹果\tりんご\tpíngguǒ\t[pʰiŋ˧˥ kwɔ˨˩˦]','你好\tこんにちは\tnǐ hǎo\t[ni˨˩˦ xɑʊ˨˩˦]','谢谢\tありがとう\txièxie\t[ɕjɛ˥˩ ɕjɛ]'].join('\n'),
+    ko:['안녕하세요\tこんにちは\tアンニョンハセヨ\t[an.njʌŋ.ha.se.jo]','사람\t人\tサラム\t[sa.ɾam]','학교\t学校\tハッキョ\t[hak̚.k͈jo]'].join('\n')
+  };
+  function templateText(){return TEMPLATES[targetCode()]||TEMPLATES.ru;}
+  function parseBulkText(raw){
+    const lines=String(raw||'').replace(/\r/g,'').split('\n').filter(line=>line.trim()),rows=[],issues=[];
+    lines.forEach((line,lineIndex)=>{let cells=line.split('\t').map(x=>x.trim());if(lines.length===1&&cells.length>4&&(cells.length%4===0||cells.length%3===0)){const width=cells.length%4===0?4:3,groups=[];for(let i=0;i<cells.length;i+=width)groups.push(cells.slice(i,i+width));cells=groups;}else cells=[cells];cells.forEach(parts=>{if(parts.length<3||parts.length>4){issues.push(`${lineIndex+1}行目：3列または4列（外国語・日本語・読み・IPA）が必要です`);return;}const [foreign,japanese,readCell='',ipaCell='']=parts;if(!foreign||!japanese){issues.push(`${lineIndex+1}行目：外国語と日本語が空欄です`);return;}let reading=readCell,ipa=ipaText(ipaCell);const embedded=reading.match(/^(.*?)\s*[\[(]([^\])]+)[\])]\s*$/);if(embedded){reading=embedded[1].trim();if(!ipa)ipa=ipaText(embedded[2]);}rows.push({foreign,japanese,reading,ipa,line:lineIndex+1});});});
+    const unique=[],seen=new Set();rows.forEach(row=>{const key=row.foreign.toLocaleLowerCase();if(seen.has(key)){issues.push(`「${row.foreign}」が入力内で重複しています`);return;}seen.add(key);unique.push(row);});return {rows:unique,issues};
+  }
+  function renderBulkPreview(){
+    const box=$('bulkPreview'),raw=$('bulkInput').value;if(!raw.trim()){box.classList.remove('show');box.innerHTML='';bulkPending=[];return;}const parsed=parseBulkText(raw);bulkPending=parsed.rows;const code=targetCode(),existing=new Set(profiles[code].words.map(w=>w.foreign.toLocaleLowerCase())),duplicates=parsed.rows.filter(w=>existing.has(w.foreign.toLocaleLowerCase())),fresh=parsed.rows.filter(w=>!existing.has(w.foreign.toLocaleLowerCase())),preview=parsed.rows.slice(0,8);
+    box.innerHTML=`<div class="preview-summary">登録先：${langName(code)} ／ 解析 ${parsed.rows.length}件 ／ 新規 ${fresh.length}件 ／ 登録済み ${duplicates.length}件</div>${preview.length?`<div style="overflow-x:auto"><table class="preview-table"><thead><tr><th>外国語</th><th>日本語</th><th>読み</th><th>IPA</th></tr></thead><tbody>${preview.map(w=>`<tr><td>${escapeHTML(w.foreign)}</td><td>${escapeHTML(w.japanese)}</td><td>${escapeHTML(w.reading||'—')}</td><td>${w.ipa?`[${escapeHTML(w.ipa)}]`:'—'}</td></tr>`).join('')}</tbody></table></div>`:''}${parsed.rows.length>8?`<div class="bulk-format">ほか ${parsed.rows.length-8}件も登録対象に含まれます。</div>`:''}${parsed.issues.length?`<div class="preview-warnings">${parsed.issues.map(escapeHTML).join(' ／ ')}</div>`:''}${duplicates.length?`<div class="preview-warnings">登録済みの ${duplicates.length}件は重複登録せずスキップします。</div>`:''}<button class="primary bulk-commit" id="commitBulkBtn" ${fresh.length?'':'disabled'} style="padding:11px 16px;font-size:12px">${fresh.length}件を単語帳に登録</button>`;
+    box.classList.add('show');const commit=$('commitBulkBtn');if(commit)commit.addEventListener('click',commitBulkImport);
+  }
+  function commitBulkImport(){const code=targetCode(),existing=new Set(profiles[code].words.map(w=>w.foreign.toLocaleLowerCase())),add=bulkPending.filter(w=>!existing.has(w.foreign.toLocaleLowerCase()));if(!add.length){showToast('新しく登録できる単語がないよ');return;}add.forEach(w=>appendWord(code,freshWord({id:`custom-${code}-${Date.now()}-${Math.random().toString(16).slice(2,8)}`,foreign:w.foreign,japanese:w.japanese,reading:w.reading,ipa:w.ipa,note:'タブ区切りで一括追加',custom:true,core:false},code)));save();renderStats();renderWordList();renderBulkPreview();refreshHome();showToast(`${langName(code)}に${add.length}語を追加！`);}
+  $('bulkInput').addEventListener('input',renderBulkPreview);$('bulkInput').addEventListener('paste',()=>setTimeout(renderBulkPreview,0));
+  $('copyTemplateBtn').addEventListener('click',async()=>{const temp=templateText();try{await navigator.clipboard.writeText(temp);showToast('この言語の4列テンプレートをコピーしたよ！');}catch(e){const el=document.createElement('textarea');el.value=temp;document.body.appendChild(el);el.select();const ok=document.execCommand('copy');el.remove();showToast(ok?'テンプレートをコピーしたよ！':'コピーできなかったので、例を入力欄に入れてね');}});
+  $('insertTemplateBtn').addEventListener('click',()=>{$('bulkInput').value=templateText();renderBulkPreview();showToast('この言語の例を入力したよ。確認して登録してね');});$('clearBulkBtn').addEventListener('click',()=>{$('bulkInput').value='';renderBulkPreview();});
+  function launchConfetti(){const layer=$('confettiLayer');layer.innerHTML='';for(let i=0;i<34;i++){const bit=document.createElement('i');bit.className='confetti-bit';bit.style.setProperty('--x',`${Math.random()*100}%`);bit.style.setProperty('--hue',`${Math.floor(Math.random()*360)}`);bit.style.setProperty('--dur',`${1.8+Math.random()*1.8}s`);bit.style.setProperty('--drift',`${Math.random()*180-90}px`);bit.style.setProperty('--rot',`${Math.random()*180}deg`);layer.appendChild(bit);}setTimeout(()=>layer.innerHTML='',4200);}
+  $('exportBtn').addEventListener('click',()=>{
+    let payload;if(isMixMode())payload={format:'vocab-lab-3',mode:activeMode,profiles:Object.fromEntries(modeCodes().map(c=>[c,profiles[c]])),mixedMeta:mixMeta[activeMode]};else payload={format:'vocab-lab-3',mode:activeMode,languageCode:activeMode,language:LANG[activeMode].name,...state};
+    const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=`${isMixMode()?MODE_INFO[activeMode].title:LANG[activeMode].name}_単語ラボ_backup.json`;a.click();URL.revokeObjectURL(url);showToast('学習データを書き出したよ');
+  });
+  $('importBtn').addEventListener('click',()=>$('importFile').click());
+  $('importFile').addEventListener('change',async e=>{
+    const file=e.target.files[0];if(!file)return;
+    try{
+      const data=JSON.parse(await file.text());
+      if(data.profiles && typeof data.profiles==='object'){
+        const codes=Object.keys(data.profiles).filter(c=>LANG[c]&&data.profiles[c]?.words);
+        if(!codes.length)throw new Error('形式');
+        if(!confirm(`${codes.map(langName).join('・')}のデータを読み込む？ 現在の該当言語の記録は置き換わるよ。`))return;
+        codes.forEach(code=>{profiles[code]=normalizeProfile(data.profiles[code],code);localStorage.setItem(PROFILE_KEYS[code],JSON.stringify(profiles[code]));});
+        if(data.mode && isMixMode(data.mode) && data.mixedMeta){mixMeta[data.mode]={...mixMeta[data.mode],...data.mixedMeta};localStorage.setItem(MIX_KEYS[data.mode],JSON.stringify(mixMeta[data.mode]));}
+        else if(data.mixedMeta && data.mode==='mix'){mixMeta.rdmix={...mixMeta.rdmix,...data.mixedMeta};localStorage.setItem(MIX_KEYS.rdmix,JSON.stringify(mixMeta.rdmix));}
+      } else {
+        if(!Array.isArray(data.words)||!data.words.length||!data.words.every(w=>w.foreign&&w.japanese))throw new Error('形式');
+        let code=data.languageCode||data.mode;
+        if(!LANG[code]){const name=String(data.language||'');code=/ロシア|russian/i.test(name)?'ru':/ドイツ|german/i.test(name)?'de':/中国|chinese|mandarin/i.test(name)?'zh':/韓国|korean/i.test(name)?'ko':(isMixMode()?targetCode():activeMode);}
+        if(!LANG[code])throw new Error('言語');
+        if(!confirm(`「${LANG[code].name}」の単語データ ${data.words.length}語を読み込む？\nこの言語の現在のデータは置き換わるよ。`))return;
+        profiles[code]=normalizeProfile(data,code);localStorage.setItem(PROFILE_KEYS[code],JSON.stringify(profiles[code]));
+      }
+      if(isMixMode())state={...mixMeta[activeMode],language:MODE_INFO[activeMode].title,languageCode:activeMode,words:modeCodes().flatMap(c=>profiles[c].words)};else state=profiles[activeMode];
+      setControls();renderStats();renderWordList();renderMastered();refreshHome();showToast('単語データを読み込んだよ');
+    }catch(err){showToast('読み込めなかったよ。単語ラボのJSONか確認してね');}
+    finally{e.target.value='';}
+  });
+  refreshHome();
+
+  // Installable PWA support (requires HTTPS or localhost; a file:// opened HTML remains usable as a web page).
+  let deferredInstallPrompt=null;
+  const installBtn=$('installButton');
+  window.addEventListener('beforeinstallprompt',event=>{event.preventDefault();deferredInstallPrompt=event;installBtn.textContent='↓ インストール';installBtn.classList.add('install-ready');});
+  window.addEventListener('appinstalled',()=>{deferredInstallPrompt=null;installBtn.textContent='✓ インストール済み';showToast('VOCAB LABをホーム画面に追加したよ！');});
+  installBtn.addEventListener('click',async()=>{
+    if(deferredInstallPrompt){deferredInstallPrompt.prompt();const choice=await deferredInstallPrompt.userChoice;deferredInstallPrompt=null;if(choice?.outcome==='accepted')showToast('インストールを開始したよ！');return;}
+    $('installHelp').classList.remove('hidden');
+  });
+  $('closeInstallHelp').addEventListener('click',()=>$('installHelp').classList.add('hidden'));
+})();
+</script>
+</body>
+</html>
